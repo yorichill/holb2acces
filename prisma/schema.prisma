@@ -1,0 +1,162 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+// SQLite pour la phase 1 ; on passera à PostgreSQL avec Docker.
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id          String       @id @default(cuid())
+  githubId    Int          @unique
+  login       String
+  name        String?
+  avatarUrl   String?
+  accessToken String?
+  createdAt   DateTime     @default(now())
+  repos       ProjectRepo[]
+  results     TaskResult[]
+  attempts    QuizAttempt[]
+  enrollments Enrollment[]
+}
+
+// Un cursus (ex. "Holberton Basics")
+model Track {
+  id          String       @id @default(cuid())
+  slug        String       @unique
+  name        String
+  position    Int
+  offered     Boolean      @default(false) // proposé sur la page d'accueil
+  summary     String       @default("")
+  projects    Project[]
+  enrollments Enrollment[]
+}
+
+// Inscription d'une personne à un cursus : ses dates = dates du cursus décalées pour démarrer à startAt
+model Enrollment {
+  id        String   @id @default(cuid())
+  userId    String
+  trackId   String
+  startAt   DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  track     Track    @relation(fields: [trackId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, trackId])
+}
+
+model Project {
+  id          String   @id @default(cuid())
+  externalId  Int?     // id de la page source (un même projet peut figurer dans deux cursus)
+  slug        String   @unique
+  title       String
+  level       String   @default("Novice")
+  weight      Int      @default(1)
+  author      String?
+  description String   // Markdown
+  resources   String   @default("") // Markdown
+  objectives  String   @default("") // Markdown
+  requirements String  @default("") // Markdown
+  repoName    String?  // nom du dépôt GitHub attendu
+  repoDir     String?  // dossier du projet dans le dépôt ("" = racine)
+  curated     Boolean  @default(false) // consignes et tests réécrits (sinon : structure importée seulement)
+  locked      Boolean  @default(false) // pas encore ouvert sur l'intranet : tâches inconnues
+  module      String   @default("") // regroupement dans la formation (ex. « Trimestre 1 », « RNCP 5 »)
+  sourceUrl   String?  // fiche source du projet (dépôt public), si pas de page intranet
+  position    Int
+  startAt     DateTime
+  durationDays Int     @default(1)
+  trackId     String
+  track       Track    @relation(fields: [trackId], references: [id])
+  tasks       Task[]
+  repos       ProjectRepo[]
+}
+
+model Task {
+  id        String   @id @default(cuid())
+  number    Int
+  title     String
+  body      String   // Markdown
+  points    Int
+  mandatory Boolean  @default(true)
+  files     String   @default("") // fichiers à rendre, séparés par des virgules
+  checkType String   @default("manual") // manual | files | docker | github
+  checkSpec String   @default("[]")     // JSON, voir src/lib/checker/types.ts
+  projectId String
+  project   Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  results   TaskResult[]
+
+  @@unique([projectId, number])
+}
+
+// Dépôt GitHub lié par l'utilisateur à un projet
+model ProjectRepo {
+  id        String  @id @default(cuid())
+  userId    String
+  projectId String
+  repoUrl   String
+  user      User    @relation(fields: [userId], references: [id])
+  project   Project @relation(fields: [projectId], references: [id])
+
+  @@unique([userId, projectId])
+}
+
+// --- QCM ---
+
+// Question rattachée à un projet (le thème) ; plusieurs bonnes réponses possibles
+model Question {
+  id          String  @id @default(cuid())
+  key         String  @unique // identifiant stable pour les réimports, ex. "linear-algebra/3"
+  projectSlug String  // projet dont elle couvre le thème
+  text        String  // Markdown court
+  options     String  // JSON string[]
+  answers     String  // JSON number[] (indices des bonnes réponses)
+  explanation String  @default("")
+}
+
+// practice : entraînement libre sur un projet ; evaluation : QCM hebdo chronométré, une tentative
+model Quiz {
+  id            String   @id @default(cuid())
+  slug          String   @unique
+  title         String
+  kind          String   // practice | evaluation
+  projectSlugs  String   // JSON string[] : thèmes couverts
+  questionCount Int
+  durationMin   Int
+  opensAt       DateTime? // évaluations : jour prévu (calendrier de référence du cursus)
+  trackSlug     String?   // évaluations : cursus concerné
+  attempts      QuizAttempt[]
+}
+
+model QuizAttempt {
+  id          String    @id @default(cuid())
+  userId      String
+  quizId      String
+  questionIds String    // JSON string[] : questions tirées pour cette tentative
+  answers     String    @default("{}") // JSON { questionId: number[] }
+  startedAt   DateTime  @default(now())
+  submittedAt DateTime?
+  awayMs      Int       @default(0) // temps passé hors de la page
+  lateStart   Boolean   @default(false)
+  rawScore    Float?    // % de bonnes réponses
+  score       Float?    // après pénalités
+  user        User      @relation(fields: [userId], references: [id])
+  quiz        Quiz      @relation(fields: [quizId], references: [id], onDelete: Cascade)
+}
+
+// Résultat d'une correction (rempli par le correcteur en phase 2)
+model TaskResult {
+  id        String   @id @default(cuid())
+  userId    String
+  taskId    String
+  score     Int
+  passed    Boolean
+  output    String   @default("")
+  checkedAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id])
+  task      Task     @relation(fields: [taskId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, taskId])
+}

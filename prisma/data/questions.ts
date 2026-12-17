@@ -1,0 +1,88 @@
+/**
+ * Banque de questions holb2acces (rédaction originale), par projet.
+ * Format : [énoncé, options, indices des bonnes réponses, explication]
+ */
+export type Q = [string, string[], number[], string];
+
+export const bank: Record<string, Q[]> = {
+  "linear-algebra": [
+    ["Quelle est la forme (shape) de `[[1, 2, 3], [4, 5, 6]]` ?", ["(3, 2)", "(2, 3)", "(6,)", "(2, 2)"], [1], "2 lignes de 3 éléments : (2, 3)."],
+    ["Si A est de forme (2, 3) et B de forme (3, 4), quelle est la forme de A @ B ?", ["(2, 4)", "(3, 3)", "(4, 2)", "Le produit est impossible"], [0], "Les dimensions intérieures (3) s'annulent : (2, 4)."],
+    ["Quel produit est impossible ?", ["(2, 3) @ (3, 1)", "(1, 4) @ (4, 4)", "(3, 2) @ (3, 2)", "(5, 5) @ (5, 1)"], [2], "Il faut que le nombre de colonnes de la première égale le nombre de lignes de la seconde : 2 ≠ 3."],
+    ["Que vaut `np.arange(10)[2:8:3]` ?", ["[2, 5]", "[2, 5, 8]", "[3, 6]", "[2, 4, 6]"], [0], "On part de 2, on avance de 3, on s'arrête avant 8 : 2, 5."],
+    ["Quelle est la transposée de `[[1, 2], [3, 4]]` ?", ["[[4, 3], [2, 1]]", "[[1, 3], [2, 4]]", "[[2, 1], [4, 3]]", "[[1, 2], [3, 4]]"], [1], "Les lignes deviennent les colonnes."],
+    ["Avec le broadcasting numpy, que donne `np.array([[1], [2]]) + np.array([10, 20])` ?", ["[[11, 21], [12, 22]]", "[11, 22]", "Une erreur", "[[11, 12], [21, 22]]"], [0], "(2, 1) + (2,) → (2, 2) : chaque ligne reçoit [10, 20]."],
+    ["Quelles opérations sont élément par élément pour deux `ndarray` de même forme ?", ["a * b", "a @ b", "a + b", "np.dot(a, b)"], [0, 2], "`*` et `+` agissent élément par élément ; `@` et `np.dot` font un produit matriciel."],
+    ["Le produit scalaire de [1, 2, 3] et [4, 5, 6] vaut :", ["32", "[4, 10, 18]", "21", "15"], [0], "1·4 + 2·5 + 3·6 = 32."],
+  ],
+  plotting: [
+    ["Quel type de graphique montre le mieux la distribution d'une variable continue ?", ["Camembert", "Histogramme", "Courbe", "Barres empilées"], [1], "L'histogramme regroupe les valeurs par intervalles."],
+    ["Pour comparer deux variables numériques entre elles, on utilise plutôt :", ["Un nuage de points", "Un camembert", "Un histogramme", "Un tableau"], [0], "Le nuage de points montre la relation entre x et y."],
+    ["Quelle instruction met l'axe y en échelle logarithmique ?", ["plt.yscale('log')", "plt.ylog()", "plt.ylim('log')", "plt.axis('log')"], [0], "`plt.yscale('log')`."],
+    ["Que fait `plt.plot(x, y, 'r--')` ?", ["Une ligne rouge en tirets", "Des points rouges", "Une ligne rouge continue", "Une ligne rouge pointillée fine"], [0], "'r' = rouge, '--' = tirets."],
+    ["Comment placer 4 graphiques dans une grille 2×2 ?", ["plt.subplots(2, 2)", "plt.figure(2, 2)", "plt.grid(2, 2)", "plt.subplot2grid((2, 2), (0, 0)) pour chaque case"], [0, 3], "`subplots(2, 2)` crée la grille d'un coup ; `subplot2grid` la remplit case par case."],
+    ["À quoi sert `plt.legend()` ?", ["Afficher les labels des courbes", "Donner un titre", "Nommer les axes", "Enregistrer la figure"], [0], "La légende reprend les `label=` passés aux tracés."],
+    ["Dans `plt.bar(x, h, bottom=b)`, à quoi sert `bottom` ?", ["À empiler les barres", "À fixer la largeur", "À tourner les barres", "À trier les barres"], [0], "Chaque barre démarre à la hauteur `bottom`."],
+    ["Quelle fonction affiche la figure à l'écran ?", ["plt.show()", "plt.draw_now()", "plt.display()", "plt.render()"], [0], "`plt.show()`."],
+  ],
+  calculus: [
+    ["Que vaut Σ_{i=1}^{4} i² ?", ["30", "10", "16", "20"], [0], "1 + 4 + 9 + 16 = 30."],
+    ["La dérivée de f(x) = 3x² est :", ["6x", "3x", "x³", "6"], [0], "(xⁿ)' = n·xⁿ⁻¹."],
+    ["La dérivée de e^(3x) est :", ["3e^(3x)", "e^(3x)", "e^(3x)/3", "3x·e^(3x-1)"], [0], "Règle de la chaîne : (e^u)' = u'·e^u."],
+    ["La dérivée de sin(x²) est :", ["2x·cos(x²)", "cos(x²)", "2cos(x)", "−2x·sin(x²)"], [0], "Chaîne : cos(x²) · 2x."],
+    ["Pour f(x, y) = x²y, que vaut ∂f/∂x ?", ["2xy", "x²", "2x", "x²y"], [0], "On dérive en x, y est constant."],
+    ["∫ 2x dx =", ["x² + C", "2x² + C", "x + C", "2 + C"], [0], "Une primitive de 2x est x²."],
+    ["∫_0^1 x dx =", ["1/2", "1", "0", "2"], [0], "[x²/2] entre 0 et 1 = 1/2."],
+    ["Pourquoi les dérivées sont-elles centrales en machine learning ?", ["Elles donnent la direction pour réduire la perte (descente de gradient)", "Elles normalisent les données", "Elles remplacent les matrices", "Elles servent uniquement aux graphiques"], [0], "Le gradient indique comment ajuster les poids."],
+  ],
+  "tensorflow-2-keras": [
+    ["Quelle API Keras permet des modèles à plusieurs entrées ou sorties ?", ["L'API fonctionnelle (K.Input, K.Model)", "K.Sequential uniquement", "Aucune", "K.layers.Dense"], [0], "Sequential ne gère qu'une pile linéaire de couches."],
+    ["À quoi sert `model.compile(...)` ?", ["Choisir optimiseur, perte et métriques", "Entraîner le modèle", "Sauvegarder le modèle", "Créer les couches"], [0], "L'entraînement se fait ensuite avec `fit`."],
+    ["Pour une classification à 10 classes avec étiquettes one-hot, quelle perte ?", ["categorical_crossentropy", "mean_squared_error", "binary_crossentropy", "hinge"], [0], "Avec des entiers, on prendrait sparse_categorical_crossentropy."],
+    ["Que fait un callback EarlyStopping(monitor='val_loss', patience=3) ?", ["Arrête l'entraînement si val_loss ne s'améliore pas pendant 3 époques", "Arrête après 3 époques", "Divise le taux d'apprentissage par 3", "Sauvegarde toutes les 3 époques"], [0], "La patience est le nombre d'époques sans amélioration toléré."],
+    ["Le Dropout pendant l'entraînement :", ["Désactive aléatoirement des neurones", "Supprime des couches", "Réduit le taux d'apprentissage", "Normalise les entrées"], [0], "Il limite le surapprentissage ; il est inactif en prédiction."],
+    ["Que contient l'objet renvoyé par `model.fit` ?", ["L'historique des pertes et métriques par époque", "Le modèle entraîné", "Les prédictions", "Les poids uniquement"], [0], "`History.history` est un dict de listes."],
+    ["Quelle méthode enregistre architecture, poids et état de l'optimiseur ?", ["model.save('m.keras')", "model.save_weights(...)", "model.to_json()", "model.summary()"], [0], "`save_weights` ne garde que les poids ; `to_json` que l'architecture."],
+    ["Quelle activation pour la dernière couche d'un classifieur multi-classes ?", ["softmax", "relu", "tanh", "linear"], [0], "softmax donne une distribution de probabilités."],
+  ],
+  "decision-tree-random-forest": [
+    ["Que mesure l'impureté de Gini d'un nœud ?", ["Le mélange des classes dans le nœud", "La profondeur de l'arbre", "Le nombre de features", "La variance des prédictions"], [0], "0 = nœud pur ; plus c'est mélangé, plus c'est élevé."],
+    ["L'impureté de Gini d'un nœud contenant 50 % de A et 50 % de B vaut :", ["0.5", "0", "1", "0.25"], [0], "1 − (0.5² + 0.5²) = 0.5."],
+    ["Un arbre trop profond risque surtout :", ["Le surapprentissage", "Le sous-apprentissage", "Une perte négative", "De ne plus pouvoir prédire"], [0], "Il mémorise le bruit des données d'entraînement."],
+    ["Une forêt aléatoire combine :", ["Plusieurs arbres entraînés sur des échantillons et features tirés au hasard", "Un arbre et un réseau de neurones", "Des arbres identiques", "Un seul arbre très profond"], [0], "Bagging + sous-ensembles de features."],
+    ["Comment une forêt aléatoire de classification prédit-elle ?", ["Vote majoritaire des arbres", "Prédiction du premier arbre", "Moyenne des profondeurs", "Arbre le plus profond"], [0], "En régression, on moyenne."],
+    ["Qu'est-ce que le bootstrap (bagging) ?", ["Tirer des échantillons avec remise", "Normaliser les données", "Élaguer l'arbre", "Supprimer les doublons"], [0], "Chaque arbre voit un échantillon différent."],
+    ["Qu'est-ce qu'une isolation forest permet de détecter ?", ["Des anomalies (outliers)", "Des classes déséquilibrées", "Des features corrélées", "Des valeurs manquantes"], [0], "Les points isolés en peu de coupes sont suspects."],
+    ["Quels hyperparamètres limitent la complexité d'un arbre ?", ["La profondeur maximale", "Le nombre minimal d'exemples par feuille", "Le taux d'apprentissage", "La taille du batch"], [0, 1], "Le taux d'apprentissage et le batch concernent les réseaux."],
+  ],
+  "classification-using-neural-networks": [
+    ["Que calcule un neurone avant activation ?", ["Une somme pondérée des entrées plus un biais", "Le maximum des entrées", "La moyenne des poids", "Une distance"], [0], "z = W·x + b."],
+    ["La sigmoïde renvoie des valeurs dans :", ["]0, 1[", "]−1, 1[", "[0, +∞[", "ℝ"], [0], "σ(z) = 1 / (1 + e^(−z))."],
+    ["La perte de régression logistique (entropie croisée binaire) pour une prédiction A et une étiquette Y est :", ["−(Y·log(A) + (1−Y)·log(1−A))", "(Y − A)²", "|Y − A|", "log(A·Y)"], [0], "Moyenne sur les exemples."],
+    ["En descente de gradient, la mise à jour d'un poids est :", ["W ← W − α·dW", "W ← W + α·dW", "W ← α·W", "W ← W / dW"], [0], "On va dans le sens opposé au gradient."],
+    ["Pourquoi initialiser les poids aléatoirement (et pas tous à zéro) ?", ["Pour casser la symétrie entre neurones", "Pour accélérer numpy", "Pour éviter les biais", "Ce n'est pas nécessaire"], [0], "Sinon tous les neurones d'une couche apprennent la même chose."],
+    ["La rétropropagation sert à :", ["Calculer les gradients de la perte par rapport aux poids", "Prédire de nouvelles données", "Mélanger les données", "Choisir l'architecture"], [0], "Application de la règle de la chaîne couche par couche."],
+    ["Un taux d'apprentissage trop grand provoque souvent :", ["Une perte qui oscille ou diverge", "Un apprentissage très lent mais stable", "Aucun effet", "Moins de paramètres"], [0], "Les pas dépassent le minimum."],
+    ["Pour classer en K classes, on utilise en sortie :", ["K neurones et softmax", "1 neurone et sigmoïde", "K neurones et relu", "1 neurone et softmax"], [0], "Une probabilité par classe."],
+  ],
+  optimization: [
+    ["Pourquoi normaliser les entrées (moyenne 0, écart-type 1) ?", ["Pour que la descente de gradient converge plus vite", "Pour réduire le nombre de features", "Pour éviter le dropout", "Pour augmenter la précision du float"], [0], "Les gradients sont mieux conditionnés."],
+    ["La descente de gradient par mini-batch :", ["Met à jour les poids après chaque petit lot d'exemples", "Utilise tout le jeu à chaque pas", "Utilise un seul exemple à chaque pas", "N'utilise pas de gradient"], [0], "Compromis entre batch complet et stochastique."],
+    ["Le momentum :", ["Moyenne exponentiellement les gradients passés", "Divise le gradient par sa norme", "Supprime le biais", "Augmente la taille du batch"], [0], "Il lisse la trajectoire et accélère."],
+    ["RMSProp adapte le pas grâce à :", ["Une moyenne mobile des carrés des gradients", "La valeur des poids", "Le nombre d'époques", "Le taux de dropout"], [0], "Le pas est divisé par √(moyenne des carrés)."],
+    ["Adam combine :", ["Momentum et RMSProp, avec correction de biais", "Dropout et batch norm", "L1 et L2", "SGD et early stopping"], [0], "β1 pour le momentum, β2 pour RMSProp."],
+    ["La décroissance inverse du temps donne α_t =", ["α / (1 + decay·t)", "α · decay^t", "α − decay·t", "α · t"], [0], "Le pas diminue à mesure que t augmente."],
+    ["La batch normalization :", ["Normalise les activations d'une couche sur le batch, puis les met à l'échelle (γ, β)", "Normalise uniquement les entrées", "Remplace la fonction de perte", "Supprime le biais des données"], [0], "Elle stabilise et accélère l'entraînement."],
+    ["Que corrige la « correction de biais » d'Adam ?", ["Les moyennes mobiles sous-estimées au début", "Le biais des neurones", "Le déséquilibre des classes", "Les valeurs manquantes"], [0], "On divise par 1 − β^t."],
+  ],
+  "error-analysis": [
+    ["La précision (precision) d'une classe vaut :", ["VP / (VP + FP)", "VP / (VP + FN)", "VN / (VN + FP)", "(VP + VN) / total"], [0], "Parmi les prédits positifs, la part de vrais."],
+    ["Le rappel (sensitivity) vaut :", ["VP / (VP + FN)", "VP / (VP + FP)", "VN / (VN + FN)", "FP / (FP + VN)"], [0], "Parmi les vrais positifs, la part retrouvée."],
+    ["La spécificité vaut :", ["VN / (VN + FP)", "VP / (VP + FN)", "VN / (VN + FN)", "FP / total"], [0], "Le « rappel » de la classe négative."],
+    ["Le F1-score est :", ["La moyenne harmonique de la précision et du rappel", "La moyenne arithmétique de la précision et du rappel", "Le produit précision × rappel", "Le taux d'erreur"], [0], "F1 = 2PR / (P + R)."],
+    ["Dans une matrice de confusion, la diagonale contient :", ["Les prédictions correctes", "Les faux positifs", "Les faux négatifs", "Les probabilités"], [0], "Ligne = vraie classe, colonne = classe prédite."],
+    ["Erreur d'entraînement faible, erreur de validation élevée : c'est…", ["Une variance élevée (surapprentissage)", "Un biais élevé (sous-apprentissage)", "Un modèle idéal", "Une erreur de données"], [0], "Le modèle généralise mal."],
+    ["Pour réduire un biais élevé, on peut :", ["Utiliser un modèle plus grand", "Entraîner plus longtemps", "Ajouter de la régularisation", "Réduire le nombre de features"], [0, 1], "La régularisation réduit la variance, pas le biais."],
+    ["Pour réduire une variance élevée, on peut :", ["Ajouter des données", "Ajouter de la régularisation", "Augmenter la taille du réseau", "Supprimer la validation"], [0, 1], "Plus de données et la régularisation aident à généraliser."],
+  ],
+};

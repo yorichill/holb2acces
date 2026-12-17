@@ -1,0 +1,3154 @@
+{
+ "tracks": [
+  {
+   "slug": "kickstart",
+   "name": "Kickstart",
+   "summary": "Formation développeur à temps plein : shell, C, sécurité, Python, SQL, web, IA, JavaScript et Node, algorithmes, CareerCraft et portfolio. Prépare au titre RNCP 5 Développeur Web et Web Mobile. Environ 10 mois.",
+   "projects": [
+    {
+     "slug": "linux-introduction",
+     "title": "Linux Introduction",
+     "module": "Outils",
+     "day": 0,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/Holberton_Tools/01-Linux%20Introduction.md",
+     "description": "Prise en main de l'environnement : terminal Linux, navigation dans le shell, éditeurs (Emacs, vi, VS Code) et assistant IA.",
+     "tasks": [
+      "0. Quiz time !|1"
+     ]
+    },
+    {
+     "slug": "shell-navigation",
+     "title": "Shell, navigation",
+     "module": "Outils",
+     "day": 1,
+     "durationDays": 1,
+     "externalId": 2436,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/Holberton_Tools/02-Shell%2C%20navigation.md"
+    },
+    {
+     "slug": "emacs",
+     "title": "Emacs",
+     "module": "Outils",
+     "day": 2,
+     "durationDays": 1,
+     "externalId": 2437,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/Holberton_Tools/03-Emacs.md"
+    },
+    {
+     "slug": "vi",
+     "title": "vi",
+     "module": "Outils",
+     "day": 3,
+     "durationDays": 1,
+     "externalId": 2438,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/Holberton_Tools/04-vi.md"
+    },
+    {
+     "slug": "open-vscode",
+     "title": "Open Visual Studio Code",
+     "module": "Outils",
+     "day": 4,
+     "durationDays": 1,
+     "externalId": 3607,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/Holberton_Tools/05-Open%20Visual%20Studio%20Code.md"
+    },
+    {
+     "slug": "ai-assistant",
+     "title": "AI Assistant",
+     "module": "Outils",
+     "day": 5,
+     "durationDays": 2,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/Holberton_Tools/06-AI%20Assistant.md",
+     "description": "Prise en main de l'environnement : terminal Linux, navigation dans le shell, éditeurs (Emacs, vi, VS Code) et assistant IA.",
+     "tasks": [
+      "0. Meet and Greet with the AI Assistant|1",
+      "1. Summary for documentation|1",
+      "2. Learn a New Concept from Scratch|1",
+      "3. Shell Basics|1",
+      "4. Describe and Diagnose a Simple Error|1",
+      "5. Clarify Two Similar Concepts|1",
+      "6. Ask AI to Review Your Thinking|1",
+      "7. Use the AI to Investigate an Environment Issue|1",
+      "8. Understand a Compilation Error|1",
+      "9. Investigate a Segmentation Fault|1",
+      "10. Decode a Shell Script Error|1"
+     ]
+    },
+    {
+     "slug": "holberton-introduction",
+     "title": "Holberton Introduction",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 7,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/01-Holberton%20Introduction.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Quiz time !|1"
+     ]
+    },
+    {
+     "slug": "introduction-to-computational-thinking",
+     "title": "Introduction to Computational Thinking",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 8,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/02-Introduction%20to%20Computational%20Thinking.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Understanding Computational Thinking|1",
+      "1. Decomposition|1",
+      "2. Pattern Recognition|1",
+      "3. Decomposition in Practice: Template Completion|1",
+      "4. Abstraction in Practice: Build a Minimal Model|1",
+      "5. Algorithmic Thinking in Practice: Assemble a Decision-Based Algorithm|1",
+      "6. Algorithms with Loops in Practice: Assemble a Repetition Structure|1",
+      "7. Flowchart|1"
+     ]
+    },
+    {
+     "slug": "scratch-getting-started",
+     "title": "[Scratch] - Getting Started",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 9,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/03-%5BScratch%5D%20-%20Getting%20Started.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Explore the Scratch Environment|1",
+      "1. Make Your Sprite Move and Speak|1",
+      "2. Add Repetition and Turning|1",
+      "3. Create a Simple Scene|1",
+      "4. Save and Share|1",
+      "5. Combine Events|1",
+      "6. Validate your understanding|1"
+     ]
+    },
+    {
+     "slug": "scratch-broadcasts",
+     "title": "[Scratch] - Broadcasts",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 10,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/04-%5BScratch%5D%20-%20Broadcasts.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Prepare Your Scene|1",
+      "1. Send a Broadcast Message|1",
+      "2. Respond to a Broadcast|1",
+      "3. Add a Conversation Chain|1",
+      "4. Animate the Sprites During Conversation|1",
+      "5. Create a Scene Transition|1",
+      "6. Validate your knowledge|1"
+     ]
+    },
+    {
+     "slug": "scratch-control-and-sensing",
+     "title": "[Scratch] - Control and sensing",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 11,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/05-%5BScratch%5D%20-%20Control%20and%20sensing.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Set Up the Game Scene|1",
+      "1. Make the Sprite Follow the Mouse Pointer|1",
+      "2. Prevent the Sprite from Getting Stuck|1",
+      "3. Add a Reaction When Close to the Mouse|1",
+      "4. Add Randomized Behavior|1",
+      "5. Add a Second Sprite That Escapes|1",
+      "6. Validate your knowledge|1"
+     ]
+    },
+    {
+     "slug": "scratch-extensions",
+     "title": "[Scratch] - Extensions",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 12,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/06-%5BScratch%5D%20-%20Extensions.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Enable the Pen Extension|1",
+      "1. Make the Sprite Draw with Motion|1",
+      "2. Control the Drawing with the Mouse|1",
+      "3. Change Pen Color and Size|1",
+      "4. Implement an Eraser Mode|1",
+      "5. Add a “Clear Canvas” Key|1",
+      "6. Validate your knowledge|1"
+     ]
+    },
+    {
+     "slug": "scratch-blocks",
+     "title": "[Scratch] - Blocks",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 13,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/07-%5BScratch%5D%20-%20Blocks.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Review Drawing with Loops|1",
+      "1. Make the Polygon Shape Dynamic|1",
+      "2. Ask the User for Input|1",
+      "3. Create a Custom Block|1",
+      "4. Handle Invalid Inputs|1",
+      "5. Draw Nested Polygons|1",
+      "6. Validate your knowledge|1"
+     ]
+    },
+    {
+     "slug": "scratch-guess-the-number",
+     "title": "[Scratch] - Guess the number",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 14,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/08-%5BScratch%5D%20-%20Guess%20the%20number.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Create the Game Variables|1",
+      "1. Generate a Random Secret Number|1",
+      "2. Ask the Player for a Guess|1",
+      "3. Add Range Selection|1",
+      "4. Add Sound and Visual Feedback|1",
+      "5. Add Limited Attempts|1",
+      "6. Validate your knowledge|1"
+     ]
+    },
+    {
+     "slug": "transition-to-text-based-programming",
+     "title": "Transition to Text-Based Programming",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 15,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/09-Transition%20to%20Text-Based%20Programming.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Print Numbers 1, 2, 3 Using a Loop|1",
+      "1. Making a Decision with a Condition|1",
+      "2. Comparing Two Values with Multiple Outcomes|1",
+      "3. Summation with a Loop|1",
+      "4. Computing a Factorial|1"
+     ]
+    },
+    {
+     "slug": "introduction-to-computer-systems",
+     "title": "Introduction to Computer Systems",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 18,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/10-Introduction%20to%20Computer%20Systems.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Von Neumann Architecture: Understanding Execution|1",
+      "1. CPU Cycle Simulation (Introductory, Linear Program)|1",
+      "2. CPU Loop Simulation (Program with Conditional Jump)|1",
+      "3. Binary Representation|1",
+      "4. Hexadecimal Representation|1",
+      "5. ASCII Representation|1",
+      "6. One File, Many Meanings — Interpreting Binary Data|1",
+      "7. Operating System Responsibilities and Filesystem Paths|1",
+      "8. Programs, Processes, and Simple CPU Scheduling|1",
+      "9. What Happens When You Run a Program?|1"
+     ]
+    },
+    {
+     "slug": "git-scm-basics",
+     "title": "Git - SCM Basics",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 21,
+     "durationDays": 3,
+     "externalId": 3598,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/11-Git%20-%20SCM%20Basics.md"
+    },
+    {
+     "slug": "github-flow-scm-basics",
+     "title": "GitHub Flow - SCM Basics",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 24,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/12-GitHub%20Flow%20-%20SCM%20Basics.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Fork and Clone|1",
+      "1. Creating Workspace Branches|1",
+      "2. Independent Document Editing|1",
+      "3. Creating Pull Requests and Reviews|1",
+      "4. Merging Changes and Tagging a Release|1",
+      "5. Conflict Creation and Resolution|1",
+      "6. Creating a Final Release and Updating the Changelog|1"
+     ]
+    },
+    {
+     "slug": "shell-basics",
+     "title": "Shell, basics",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 27,
+     "durationDays": 3,
+     "externalId": 2019,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/13-Shell%2C%20basics.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Where am I?|6",
+      "1. What’s in there?|5",
+      "2. There is no place like home|5",
+      "3. The long format|5",
+      "4. Hidden files|5",
+      "5. I love numbers|5",
+      "6. Welcome|4",
+      "7. Betty in my first directory|5",
+      "8. Bye bye Betty|5",
+      "9. Bye bye My first directory|5",
+      "10. Back to the future|5",
+      "11. Lists|5",
+      "12. File type|5",
+      "13. We are symbols, and inhabit symbols|5",
+      "14. Copy HTML files|5",
+      "15. Let’s move|5",
+      "16. Clean Emacs|5",
+      "17. Tree|5"
+     ]
+    },
+    {
+     "slug": "shell-permissions",
+     "title": "Shell, permissions",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 30,
+     "durationDays": 3,
+     "externalId": 2020,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/14-Shell%2C%20permissions.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. My name is Betty|5",
+      "1. Who am I|5",
+      "2. Groups|5",
+      "3. New owner|4",
+      "4. Empty!|5",
+      "5. Execute|5",
+      "6. Multiple permissions|5",
+      "7. Everybody!|5",
+      "8. James Bond|4",
+      "9. John Doe|5",
+      "10. Look in the mirror|5",
+      "11. Directories|5",
+      "12. More directories|5",
+      "13. Change group|4",
+      "14. Owner and group|4",
+      "15. Symbolic links|4",
+      "16. If only|4"
+     ]
+    },
+    {
+     "slug": "shell-i-o-redirections-and-filters",
+     "title": "Shell, I/O Redirections and filters",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 33,
+     "durationDays": 3,
+     "externalId": 2021,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/15-Shell%2C%20IO%20Redirections%20and%20filters.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Hello World|6",
+      "1. Confused smiley|5",
+      "2. Let's display a file|5",
+      "3. What about 2?|5",
+      "4. Last lines of a file|5",
+      "5. I'd prefer the first ones actually|5",
+      "6. Line #2|5",
+      "7. It is a good file that cuts iron without making a noise|5",
+      "8. Save current state of directory|5",
+      "9. Duplicate last line|5",
+      "10. No more javascript|5",
+      "11. Don't just count your directories, make your directories count|5",
+      "12. What’s new|5",
+      "13. Being unique is better than being perfect|5",
+      "14. It must be in that file|5",
+      "15. Count that word|5",
+      "16. What's next?|5",
+      "17. I hate bins|5",
+      "18. Letters only please|5",
+      "19. A to Z|5",
+      "20. Without C, you would live in hiago|5",
+      "21. esreveR|5",
+      "22. DJ Cut Killer|5",
+      "23. Empty casks make the most noise|1",
+      "24. A gif is worth ten thousand words|1",
+      "25. Acrostic|1",
+      "26. The biggest fan|1"
+     ]
+    },
+    {
+     "slug": "shell-init-files-variables-and-expansions",
+     "title": "Shell, init files, variables and expansions",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 36,
+     "durationDays": 3,
+     "externalId": 2022,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/16-Shell%2C%20init%20files%2C%20variables%20and%20expansions.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. <o>|5",
+      "1. Hello you|5",
+      "2. The path to success is to take massive, determined action|5",
+      "3. If the path be beautiful, let us not ask where it leads|5",
+      "4. Global variables|5",
+      "5. Local variables|5",
+      "6. Local variable|5",
+      "7. Global variable|5",
+      "8. Every addition to true knowledge is an addition to human power|5",
+      "9. Divide and rule|5",
+      "10. Love is anterior to life, posterior to death, initial of creation, and the exponent of breath|5",
+      "11. There are 10 types of people in the world -- Those who understand binary, and those who don't|5",
+      "12. Combination|5",
+      "13. Floats|5",
+      "14. Decimal to Hexadecimal|5",
+      "15. What happens when you type ls *.c|1",
+      "16. Everyone is a proponent of strong encryption|1",
+      "17. The eggs of the brood need to be an odd number|1",
+      "18. I'm an instant star. Just add water and stir.|1"
+     ]
+    },
+    {
+     "slug": "intro-to-containers-docker-concepts",
+     "title": "Intro to Containers (Docker Concepts)",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 39,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/17-Intro%20to%20Containers%20(Docker%20Concepts).md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Computing Environment|1",
+      "1. Identifying Development Challenges|1",
+      "2. Preparing the Local Environment|1",
+      "3. Pulling and Running a Basic Container|1",
+      "4. Inspecting Images and Containers|1",
+      "5. Creating a Custom Dockerfile|1",
+      "6. Observing Docker Build Cache Behavior|1",
+      "7. Understanding the Container Lifecycle|1",
+      "8. Volumes and Persistence Basics|1",
+      "9. Cleaning Up the Docker System State|1"
+     ]
+    },
+    {
+     "slug": "c-introduction",
+     "title": "C Introduction",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 42,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/18-C%20Introduction.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Quiz time !|1"
+     ]
+    },
+    {
+     "slug": "c-hello-world",
+     "title": "C - Hello, World",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 43,
+     "durationDays": 3,
+     "externalId": 2151,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/19-C%20-%20Hello%2C%20World.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Preprocessor|5",
+      "1. Compiler|5",
+      "2. Assembler|5",
+      "3. Name|5",
+      "4. Hello, puts|7",
+      "5. Hello, printf|7",
+      "6. Size is not grandeur, and territory does not make a nation|7",
+      "7. What happens when you type gcc main.c|1",
+      "8. Intel|1",
+      "9. UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity|1"
+     ]
+    },
+    {
+     "slug": "c-variables-if-else-while",
+     "title": "C - Variables, if, else, while",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 46,
+     "durationDays": 3,
+     "externalId": 2152,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/20-C%20-%20Variables%2C%20if%2C%20else%2C%20while.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Positive anything is better than negative nothing|7",
+      "1. The last digit|7",
+      "2. I sometimes suffer from insomnia. And when I can't fall asleep, I play what I call the alphabet game|7",
+      "3. alphABET|7",
+      "4. When I was having that alphabet soup, I never thought that it would pay off|7",
+      "5. Numbers|7",
+      "6. Numberz|7",
+      "7. Smile in the mirror|7",
+      "8. Hexadecimal|7",
+      "9. Patience, persistence and perspiration make an unbeatable combination for success|7",
+      "10. Inventing is a combination of brains and materials. The more brains you use, the less material you need|1",
+      "11. The success combination in business is: Do what you do better... and: do more of what you do...|1",
+      "12. Software is eating the World|1"
+     ]
+    },
+    {
+     "slug": "c-functions-nested-loops",
+     "title": "C - Functions, nested loops",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 49,
+     "durationDays": 3,
+     "externalId": 2153,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/21-C%20-%20Functions%2C%20nested%20loops.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. _putchar|7",
+      "1. I sometimes suffer from insomnia. And when I can't fall asleep, I play what I call the alphabet game|7",
+      "2. 10 x alphabet|7",
+      "3. islower|14",
+      "4. isalpha|14",
+      "5. Sign|10",
+      "6. There is no such thing as absolute value in this world. You can only estimate what a thing is worth to you|10",
+      "7. There are only 3 colors, 10 digits, and 7 notes; it's what we do with them that's important|8",
+      "8. I'm federal agent Jack Bauer, and today is the longest day of my life|6",
+      "9. Learn your times table|6",
+      "10. a + b|9",
+      "11. 98 Battery Street, the OG|8",
+      "12. The World looks like a multiplication-table, or a mathematical equation, which, turn it how you will, balances itself|1",
+      "13. Nature made the natural numbers; All else is the work of women|1",
+      "14. In computer class, the first assignment was to write a program to print the first 100 Fibonacci numbers. Instead, I wrote a program that would steal passwords of students. My teacher gave me an A|1",
+      "15. Even Liber Abbaci|1",
+      "16. In computer class, the first assignment was to write a program to print the first 100 Fibonacci numbers. Instead, I wrote a program that would steal passwords of students. My teacher gave me an A+|1"
+     ]
+    },
+    {
+     "slug": "c-simple-calculator",
+     "title": "C - Simple Calculator",
+     "module": "Projets d'intégration",
+     "day": 52,
+     "durationDays": 4,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Integration_Projects/01-C%20-%20Simple%20Calculator.md",
+     "description": "Projets plus longs qui assemblent les notions du trimestre : calculatrice, printf, revue de code assistée par IA, shell.",
+     "tasks": [
+      "0. Setup + Skeleton Program|1",
+      "1. Menu Loop + Choice Validation|1",
+      "2. Addition|1",
+      "3. Subtraction|1",
+      "4. Multiplication|1",
+      "5. Division|1",
+      "6. Invalid Input Recovery|1"
+     ]
+    },
+    {
+     "slug": "debugging-visualization-with-python-tutor",
+     "title": "Debugging Visualization with Python Tutor",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 56,
+     "durationDays": 2,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/22-Debugging%20Visualization%20with%20Python%20Tutor.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Debugging a Counting Function|1",
+      "1. Debugging Nested Loops|1",
+      "2. Debugging State Across Function Calls|1"
+     ]
+    },
+    {
+     "slug": "c-more-functions-more-nested-loops",
+     "title": "C - More functions, more nested loops",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 58,
+     "durationDays": 3,
+     "externalId": 2154,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/23-C%20-%20More%20functions%2C%20more%20nested%20loops.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. isupper|4",
+      "1. isdigit|6",
+      "2. Collaboration is multiplication|7",
+      "3. The numbers speak for themselves|6",
+      "4. I believe in numbers and signs|6",
+      "5. Numbers constitute the only universal language|6",
+      "6. The shortest distance between two points is a straight line|7",
+      "7. I feel like I am diagonally parked in a parallel universe|7",
+      "8. You are so much sunshine in every square inch|7",
+      "9. Fizz-Buzz|7",
+      "10. Triangles|7",
+      "11. The problem of distinguishing prime numbers from composite numbers and of resolving the latter into their prime factors is known to be one of the most important and useful in arithmetic|1",
+      "12. Numbers have life; they're not just symbols on paper|1"
+     ]
+    },
+    {
+     "slug": "green-tech-efficiency-benchmarking-lab",
+     "title": "Green Tech Efficiency & Benchmarking Lab",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 61,
+     "durationDays": 2,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/24-Green%20Tech%20Efficiency%20%26%20Benchmarking%20Lab.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Baseline Execution Measurement|1",
+      "1. Algorithmic Efficiency Comparison|1",
+      "2. Controlled Instrumentation Experiment|1",
+      "3. Written Report|1"
+     ]
+    },
+    {
+     "slug": "c-pointers-arrays-and-strings",
+     "title": "C - Pointers, arrays and strings",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 63,
+     "durationDays": 3,
+     "externalId": 2155,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/25-C%20-%20Pointers%2C%20arrays%20and%20strings.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. 98 Battery st.|7",
+      "1. Don't swap horses in crossing a stream|7",
+      "2. This report, by its very length, defends itself against the risk of being read|7",
+      "3. I do not fear computers. I fear the lack of them|7",
+      "4. I can only go one way. I've not got a reverse gear|7",
+      "5. A good engineer thinks in reverse and asks himself about the stylistic consequences of the components and systems he proposes|7",
+      "6. Half the lies they tell about me aren't true|7",
+      "7. Winning is only half of it. Having fun is the other half|7",
+      "8. Arrays are not pointers|7",
+      "9. strcpy|8",
+      "10. Great leaders are willing to sacrifice the numbers to save the people. Poor leaders sacrifice the people to save the numbers|19",
+      "11. Don't hate the hacker, hate the code|1"
+     ]
+    },
+    {
+     "slug": "c-more-pointers-arrays-and-strings",
+     "title": "C - More pointers, arrays and strings",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 66,
+     "durationDays": 3,
+     "externalId": 2156,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/26-C%20-%20More%20pointers%2C%20arrays%20and%20strings.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. strcat|7",
+      "1. strncat|7",
+      "2. strncpy|8",
+      "3. strcmp|7",
+      "4. I am a kind of paranoid in reverse. I suspect people of plotting to make me happy|7",
+      "5. Always look up|7",
+      "6. Expect the best. Prepare for the worst. Capitalize on what comes|7",
+      "7. Mozart composed his music not for the elite, but for everybody|7",
+      "8. rot13|1",
+      "9. Numbers have life; they're not just symbols on paper|1",
+      "10. A dream doesn't become reality through magic; it takes sweat, determination and hard work|1",
+      "11. It is the addition of strangeness to beauty that constitutes the romantic character in art|1",
+      "12. Noise is a buffer, more effective than cubicles or booth walls|1"
+     ]
+    },
+    {
+     "slug": "c-even-more-pointers-arrays-and-strings",
+     "title": "C - Even more pointers, arrays and strings",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 69,
+     "durationDays": 3,
+     "externalId": 2157,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/27-C%20-%20Even%20more%20pointers%2C%20arrays%20and%20strings.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. memset|7",
+      "1. memcpy|7",
+      "2. strchr|7",
+      "3. strspn|7",
+      "4. strpbrk|7",
+      "5. strstr|7",
+      "6. Chess is mental torture|7",
+      "7. The line of life is a ragged diagonal between duty and desire|7",
+      "8. Double pointer, double fun|1",
+      "9. My primary goal of hacking was the intellectual curiosity, the seduction of adventure|1"
+     ]
+    },
+    {
+     "slug": "c-recursion",
+     "title": "C - Recursion",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 72,
+     "durationDays": 3,
+     "externalId": 2158,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Advanced_Topics/01-C%20-%20Recursion.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. She locked away a secret, deep inside herself, something she once knew to be true... but chose to forget|7",
+      "1. Why is it so important to dream? Because, in my dreams we are together|7",
+      "2. Dreams feel real while we're in them. It's only when we wake up that we realize something was actually strange|7",
+      "3. You mustn't be afraid to dream a little bigger, darling|7",
+      "4. Once an idea has taken hold of the brain it's almost impossible to eradicate|7",
+      "5. Your subconscious is looking for the dreamer|7",
+      "6. Inception. Is it possible?|7",
+      "7. They say we only use a fraction of our brain's true potential. Now that's when we're awake. When we're asleep, we can do almost anything|1",
+      "8. Inception. Now, before you bother telling me it's impossible...|1"
+     ]
+    },
+    {
+     "slug": "c-malloc-free",
+     "title": "C - malloc, free",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 75,
+     "durationDays": 3,
+     "externalId": 2161,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/28-C%20-%20malloc%2C%20free.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Float like a butterfly, sting like a bee|10",
+      "1. The woman who has no imagination has no wings|10",
+      "2. He who is not courageous enough to take risks will accomplish nothing in life|10",
+      "3. If you even dream of beating me you'd better wake up and apologize|10",
+      "4. It's not bragging if you can back it up|7",
+      "5. It isn't the mountains ahead to climb that wear you out; it's the pebble in your shoe|1",
+      "6. I will show you how great I am|1"
+     ]
+    },
+    {
+     "slug": "c-more-malloc-free",
+     "title": "C - More malloc, free",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 78,
+     "durationDays": 3,
+     "externalId": 2162,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/29-C%20-%20More%20malloc%2C%20free.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Trust no one|6",
+      "1. string_nconcat|9",
+      "2. _calloc|10",
+      "3. array_range|11",
+      "4. _realloc|1",
+      "5. We must accept finite disappointment, but never lose infinite hope|1"
+     ]
+    },
+    {
+     "slug": "c-structures-typedef",
+     "title": "C - Structures, typedef",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 81,
+     "durationDays": 3,
+     "externalId": 2164,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/30-C%20-%20Structures%2C%20typedef.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Poppy|7",
+      "1. A dog is the only thing on earth that loves you more than you love yourself|7",
+      "2. A dog will teach you unconditional love. If you can have that in your life, things won't be too bad|6",
+      "3. Outside of a dog, a book is a man's best friend. Inside of a dog it's too dark to read|7",
+      "4. A door is what a dog is perpetually on the wrong side of|9",
+      "5. How many legs does a dog have if you call his tail a leg? Four. Saying that a tail is a leg doesn't make it a leg|8"
+     ]
+    },
+    {
+     "slug": "secure-input-memory-lab",
+     "title": "Secure Input & Memory Lab",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 84,
+     "durationDays": 2,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/31-Secure%20Input%20%26%20Memory%20Lab.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Vulnerable Code Familiarization (Baseline & Risk Identification)|1",
+      "1. Memory Error Detection with Valgrind (Evidence & Classification)|1",
+      "2. Unsafe Input & Buffer Overflow Analysis (Exploitability Reasoning + Safer Design Plan)|1",
+      "3. Dangling Pointers & Memory Lifetime Analysis (Ownership, Scope, and Validity)|1",
+      "4. Patching and Hardening (Fixes + Regression Proof)|1",
+      "5. AI-Assisted Commentary (Validate Reasoning, Not Code)|1",
+      "6. Final Integrative Evaluation|1"
+     ]
+    },
+    {
+     "slug": "c-function-pointers",
+     "title": "C - Function pointers",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 86,
+     "durationDays": 3,
+     "externalId": 2165,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/32-C%20-%20Function%20pointers.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. What's my name|7",
+      "1. If you spend too much time thinking about a thing, you'll never get it done|8",
+      "2. To hell with circumstances; I create opportunities|9",
+      "3. A goal is not always meant to be reached, it often serves simply as something to aim at|15",
+      "4. Most hackers are young because young people tend to be adaptable. As long as you remain adaptable, you can always be a good hacker|1"
+     ]
+    },
+    {
+     "slug": "c-variadic-functions",
+     "title": "C - Variadic functions",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 89,
+     "durationDays": 3,
+     "externalId": 2166,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/33-C%20-%20Variadic%20functions.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Beauty is variable, ugliness is constant|7",
+      "1. To be is to be the value of a variable|8",
+      "2. One woman's constant is another woman's variable|9",
+      "3. To be is a to be the value of a variable|9",
+      "4. Real programmers can write assembly code in any language|1"
+     ]
+    },
+    {
+     "slug": "integration-project-printf",
+     "title": "Integration Project: printf",
+     "module": "Projets d'intégration",
+     "day": 92,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Integration_Projects/02-Integration%20Project%3A%20printf.md",
+     "description": "Projets plus longs qui assemblent les notions du trimestre : calculatrice, printf, revue de code assistée par IA, shell.",
+     "tasks": [
+      "0. I'm not going anywhere. You can print that wherever you want to. I'm here and I'm a Spur for life|1",
+      "1. Education is when you read the fine print. Experience is what you get if you don't|1",
+      "2. With a face like mine, I do better in print|1",
+      "3. What one has not experienced, one will never understand in print|1"
+     ]
+    },
+    {
+     "slug": "ai-assisted-code-reviewer-printf",
+     "title": "AI-Assisted Code Reviewer (printf)",
+     "module": "Projets d'intégration",
+     "day": 99,
+     "durationDays": 2,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Integration_Projects/03-AI-Assisted%20Code%20Reviewer%20(printf).md",
+     "description": "Projets plus longs qui assemblent les notions du trimestre : calculatrice, printf, revue de code assistée par IA, shell.",
+     "tasks": [
+      "0. Codebase Confirmation and Global Understanding|1",
+      "1. Focus Area Selection|1",
+      "2. AI-Assisted Code Review|1",
+      "3. Analysis and Critique of AI Feedback|1",
+      "4. Reflective Technical Blog Post|1",
+      "5. Mentor Evaluation (Individual Analysis, Shared Codebase)|1"
+     ]
+    },
+    {
+     "slug": "c-argc-argv",
+     "title": "C - argc, argv",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 101,
+     "durationDays": 3,
+     "externalId": 2160,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/34-C%20-%20argc%2C%20argv.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. It ain't what they call you, it's what you answer to|7",
+      "1. Silence is argument carried out by other means|7",
+      "2. The best argument against democracy is a five-minute conversation with the average voter|7",
+      "3. Neither irony nor sarcasm is argument|8",
+      "4. To infinity and beyond|8",
+      "5. Minimal Number of Coins for Change|1"
+     ]
+    },
+    {
+     "slug": "ai-memory-visualizer-valgrind-tracer",
+     "title": "AI Memory Visualizer + Valgrind Tracer",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 104,
+     "durationDays": 2,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/35-AI%20Memory%20Visualizer%20%2B%20Valgrind%20Tracer.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. AI Memory Visualizer|1",
+      "1. Valgrind & AI Memory Tracer|1",
+      "2. AI Assisted Crash Report|1",
+      "3. Peer Review Readiness Check|1"
+     ]
+    },
+    {
+     "slug": "dynamic-analysis-reverse-logic-with-gdb",
+     "title": "Dynamic Analysis & Reverse Logic with GDB",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 106,
+     "durationDays": 2,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/36-Dynamic%20Analysis%20%26%20Reverse%20Logic%20with%20GDB.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. GDB Fundamentals|1",
+      "1. Dynamic Analysis with VS Code|1"
+     ]
+    },
+    {
+     "slug": "c-singly-linked-lists",
+     "title": "C - Singly linked lists",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 108,
+     "durationDays": 3,
+     "externalId": 2168,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/37-C%20-%20Singly%20linked%20lists.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Print list|9",
+      "1. List length|8",
+      "2. Add node|9",
+      "3. Add node at the end|9",
+      "4. Free list|8",
+      "5. The Hare and the Tortoise|1"
+     ]
+    },
+    {
+     "slug": "c-doubly-linked-lists",
+     "title": "C - Doubly linked lists",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 111,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/38-C%20-%20Doubly%20linked%20lists.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Print list|1",
+      "1. List length|1",
+      "2. Add node|1",
+      "3. Add node at the end|1",
+      "4. Free list|1",
+      "5. Get node at index|1",
+      "6. Sum list|1",
+      "7. Insert at index|1",
+      "8. Delete at index|1",
+      "9. Crackme4|1",
+      "10. Palindromes|1",
+      "11. crackme5|1"
+     ]
+    },
+    {
+     "slug": "c-hash-tables",
+     "title": "C - Hash tables",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 114,
+     "durationDays": 3,
+     "externalId": 2181,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/39-C%20-%20Hash%20tables.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. >>> ht = {}|5",
+      "1. djb2|6",
+      "2. key -> index|5",
+      "3. >>> ht['betty'] = 'cool'|10",
+      "4. >>> ht['betty']|6",
+      "5. >>> print(ht)|5",
+      "6. >>> del ht|10",
+      "7. $ht['Betty'] = 'Cool'|10"
+     ]
+    },
+    {
+     "slug": "secure-data-handling-lab",
+     "title": "Secure Data Handling Lab",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 117,
+     "durationDays": 2,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/40-Secure%20Data%20Handling%20Lab.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Codebase Familiarization (Analysis Only)|1",
+      "1. Fix Ownership of Session Fields|1",
+      "2. Safe Updates of Session Data|1",
+      "3. Harden Store Insertion and Failure Handling|1",
+      "4. Safe Deletion and Lifetime Handling|1",
+      "5. Full Cleanup and Lifecycle Hardening|1",
+      "6. Final Regression Suite|1"
+     ]
+    },
+    {
+     "slug": "c-binary-trees",
+     "title": "C - Binary Trees",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 119,
+     "durationDays": 4,
+     "externalId": 2189,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/41-C%20-%20Binary%20Trees.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. New node|6",
+      "1. Insert left|7",
+      "2. Insert right|7",
+      "3. Delete|6",
+      "4. Is leaf|7",
+      "5. Is root|6",
+      "6. Pre-order traversal|8",
+      "7. In-order traversal|8",
+      "8. Post-order traversal|8",
+      "9. Height|8",
+      "10. Depth|7",
+      "11. Size|8",
+      "12. Leaves|8",
+      "13. Nodes|8",
+      "14. Balance factor|9",
+      "15. Is full|12",
+      "16. Is perfect|12",
+      "17. Sibling|10",
+      "18. Uncle|12",
+      "19. Lowest common ancestor|1",
+      "20. Level-order traversal|1",
+      "21. Is complete|1",
+      "22. Rotate left|1",
+      "23. Rotate right|1",
+      "24. Is BST|1",
+      "25. BST - Insert|1",
+      "26. BST - Array to BST|1",
+      "27. BST - Search|1",
+      "28. BST - Search|1",
+      "29. BST - Remove|1",
+      "30. Big O #BST|1",
+      "31. Is AVL|1",
+      "32. AVL - Insert|1",
+      "33. AVL - Array to AVL|1",
+      "34. AVL - Remove|1",
+      "35. AVL - From sorted array|1",
+      "36. Big O #AVL Tree|1",
+      "37. Is Binary heap|1",
+      "38. Heap - Insert|1",
+      "39. Heap - Array to Binary Heap|1",
+      "40. Heap - Extract|1",
+      "41. Heap - Sort|1",
+      "42. Big O #Binary Heap|1",
+      "43. Big O #Binary Heap|1"
+     ]
+    },
+    {
+     "slug": "c-sorting-algorithms-big-o",
+     "title": "C - Sorting algorithms & Big O",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 123,
+     "durationDays": 3,
+     "externalId": 2179,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Trimester_1/42-C%20-%20Sorting%20algorithms%20%26%20Big%20O.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Bubble sort|12",
+      "1. Insertion sort|12",
+      "2. Selection sort|12",
+      "3. Quick sort|12",
+      "4. Shell sort - Knuth Sequence|1",
+      "5. Cocktail shaker sort|1",
+      "6. Counting sort|1",
+      "7. Merge sort|1",
+      "8. Heap sort|1",
+      "9. Radix sort|1",
+      "10. Bitonic sort|1",
+      "11. Quick Sort - Hoare Partition scheme|1",
+      "12. Dealer|1"
+     ]
+    },
+    {
+     "slug": "c-file-i-o",
+     "title": "C - File I/O",
+     "module": "Trimestre 1 : shell, C et sécurité",
+     "day": 126,
+     "durationDays": 3,
+     "externalId": 2173,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Advanced_Topics/02-C%20-%20File%20I0.md",
+     "description": "Pensée informatique, shell, Git, conteneurs, puis le langage C (pointeurs, mémoire, structures, listes, arbres, tris) avec des labs de sécurité et de débogage.",
+     "tasks": [
+      "0. Tread lightly, she is near|9",
+      "1. Under the snow|8",
+      "2. Speak gently, she can hear|8",
+      "3. cp|13",
+      "4. elf|1"
+     ]
+    },
+    {
+     "slug": "c-simple-shell",
+     "title": "C - Simple Shell",
+     "module": "Projets d'intégration",
+     "day": 129,
+     "durationDays": 21,
+     "externalId": 2174,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Integration_Projects/04-C%20-%20Simple%20Shell.md",
+     "description": "Projets plus longs qui assemblent les notions du trimestre : calculatrice, printf, revue de code assistée par IA, shell.",
+     "tasks": [
+      "0. README, man, AUTHORS|65",
+      "1. Betty would be proud|10",
+      "2. Simple shell 0.1|7",
+      "3. Simple shell 0.2|3",
+      "4. Simple shell 0.3|30",
+      "5. Simple shell 0.4|2",
+      "6. Simple shell 1.0|3",
+      "7. What happens when you type `ls -l *.c` in the shell|1",
+      "8. Test suite|1",
+      "9. Simple shell 0.1.1|1",
+      "10. Simple shell 0.2.1|1",
+      "11. Simple shell 0.4.1|1",
+      "12. Simple shell 0.4.2|1",
+      "13. setenv, unsetenv|1",
+      "14. cd|1",
+      "15. ;|1",
+      "16. && and |||1",
+      "17. alias|1",
+      "18. Variables|1",
+      "19. Comments|1",
+      "20. help|1",
+      "21. history|1",
+      "22. File as input|1"
+     ]
+    },
+    {
+     "slug": "python-environment-first-programs",
+     "title": "Python - Environment & First Programs",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 150,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/01-Python%20-%20Environment%20%26%20First%20Programs.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Interpreter Reasoning|1",
+      "1. Deterministic Script Output|1",
+      "2. Installing and Using `pycodestyle` with `pip`|1",
+      "3. Virtual Environment Isolation|1"
+     ]
+    },
+    {
+     "slug": "pascal-s-triangle",
+     "title": "Pascal's Triangle",
+     "module": "Algorithmes d'entretien",
+     "day": 150,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/01-Pascal's%20Triangle.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. Pascal's Triangle|1"
+     ]
+    },
+    {
+     "slug": "careercraft-1ere-annee-tests-techniques",
+     "title": "CareerCraft - 1ère année - Tests techniques",
+     "module": "CareerCraft",
+     "day": 150,
+     "durationDays": 14,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%201%C3%A8re%20ann%C3%A9e%20-%20Tests%20techniques.md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. HTML & CSS|1",
+      "1. JavaScript|1",
+      "2. Python et programmation orientée objet|1",
+      "3. Back-end, API et développement d’applications web|1",
+      "4. SQL et MySQL|1",
+      "5. Bases de sécurité informatique web|1",
+      "6. Quiz - HTML, CSS & JS|1",
+      "7. Quiz - Python, POO, SQL, NoSQL & Backend|1"
+     ]
+    },
+    {
+     "slug": "python-control-flow",
+     "title": "Python - Control Flow",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 153,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/02-Python%20-%20Control%20Flow.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Positive anything is better than negative nothing|1",
+      "1. The last digit|1",
+      "2. Alphabet Game (Lowercase)|1",
+      "3. Hexadecimal Printing|1",
+      "4. 00...99|1",
+      "5. Combinations of Two Digits|1",
+      "6. Control Flow Concepts Quiz|1"
+     ]
+    },
+    {
+     "slug": "python-functions-modularity",
+     "title": "Python - Functions & Modularity",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 156,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/03-Python%20-%20Functions%20%26%20Modularity.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. islower|1",
+      "1. To Uppercase|1",
+      "2. Print Last Digit|1",
+      "3. a ^ b|1",
+      "4. Script Execution and Import Behavior|1",
+      "5. Import a Simple Function from a Simple File|1",
+      "6. My First Toolbox|1",
+      "7. Everything Can Be Imported|1"
+     ]
+    },
+    {
+     "slug": "lockboxes",
+     "title": "Lockboxes",
+     "module": "Algorithmes d'entretien",
+     "day": 157,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/02-Lockboxes.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. Lockboxes|1"
+     ]
+    },
+    {
+     "slug": "python-core-data-structures",
+     "title": "Python - Core Data Structures",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 159,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/04-Python%20-%20Core%20Data%20Structures.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Print a list of integers|1",
+      "1. Safe access to a list element|1",
+      "2. Replace an element in a list|1",
+      "3. Print a matrix of integers|1",
+      "4. Tuple addition|1",
+      "5. Common elements in two sets|1",
+      "6. Update or add a key/value in a dictionary|1",
+      "7. Best score|1",
+      "8. Core data structures quiz|1"
+     ]
+    },
+    {
+     "slug": "python-exception-handling",
+     "title": "Python - Exception Handling",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 162,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/05-Python%20-%20Exception%20Handling.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Safe list printing|1",
+      "1. Safe integer printing|1",
+      "2. Safe list printing with type handling|1",
+      "3. Divide two integers safely|1",
+      "4. Raise exception|1",
+      "5. Raise a message|1",
+      "6. Exception Handling Quiz|1"
+     ]
+    },
+    {
+     "slug": "minimum-operations",
+     "title": "Minimum Operations",
+     "module": "Algorithmes d'entretien",
+     "day": 164,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/03-Minimum%20Operations.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. Minimum Operations|1"
+     ]
+    },
+    {
+     "slug": "careercraft-atelier-cv",
+     "title": "CareerCraft - Atelier CV",
+     "module": "CareerCraft",
+     "day": 164,
+     "durationDays": 14,
+     "externalId": 3585,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%20Atelier%20CV.md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. Construis ton CV|23",
+      "1. Nomme correctement ton CV|3",
+      "2. Les détails comptent|7",
+      "3. Partage ton CV|1",
+      "4. Scanne ton CV|3"
+     ]
+    },
+    {
+     "slug": "python-classes-object-model",
+     "title": "Python - Classes & Object Model",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 165,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/06-Python%20-%20Classes%20%26%20Object%20Model.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Exploring Objects|1",
+      "1. My First Square|1",
+      "2. Square with Size|1",
+      "3. Size Validation|1",
+      "4. Area of a Square|1",
+      "5. Access and Update Private Attribute|1",
+      "6. Printing a Square|1",
+      "7. Print Square Instance|1",
+      "8. Rectangle Class|1",
+      "9. Area and Perimeter|1",
+      "10. Final Quiz: Classes & Object Model|1"
+     ]
+    },
+    {
+     "slug": "python-inheritance-polymorphism",
+     "title": "Python – Inheritance & Polymorphism",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 168,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/07-Python%20%E2%80%93%20Inheritance%20%26%20Polymorphism.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Introduction to Inheritance and Polymorphism|1",
+      "1. Base Geometry|1",
+      "2. Rectangle|1",
+      "3. Full Rectangle|1",
+      "4. Square #1|1",
+      "5. Square #2|1",
+      "6. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "python-abstract-classes-interfaces",
+     "title": "Python - Abstract Classes & Interfaces",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 171,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/08-Python%20-%20Abstract%20Classes%20%26%20Interfaces.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Abstract Animal Class and its Subclasses|1",
+      "1. Shapes, Interfaces, and Duck Typing|1",
+      "2. The Enigmatic FlyingFish - Exploring Multiple Inheritance|1",
+      "3. The Mystical Dragon - Mastering Mixins|1",
+      "4. Extending the Python List|1",
+      "5. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "log-parsing",
+     "title": "Log Parsing",
+     "module": "Algorithmes d'entretien",
+     "day": 171,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/04-Log%20Parsing.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. Log parsing|1"
+     ]
+    },
+    {
+     "slug": "introduction-to-uml-modeling",
+     "title": "Introduction to UML Modeling",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 174,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/09-Introduction%20to%20UML%20Modeling.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Class Diagram|1",
+      "1. Sequence Diagram|1",
+      "2. Concept Validation Quiz|1"
+     ]
+    },
+    {
+     "slug": "uml-design-lab",
+     "title": "UML Design Lab",
+     "module": "Ateliers PLD",
+     "day": 177,
+     "durationDays": 2,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-PLD_Activities/01-UML%20Design%20Lab.md",
+     "description": "Ateliers en groupe : modélisation UML et modèles de données non relationnels.",
+     "tasks": [
+      "0. Problem Analysis|1",
+      "1. Class Diagram|1",
+      "2. Sequence Diagrams|1",
+      "3. Design Justification|1"
+     ]
+    },
+    {
+     "slug": "utf-8-validation",
+     "title": "UTF-8 Validation",
+     "module": "Algorithmes d'entretien",
+     "day": 178,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/05-UTF-8%20Validation.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. UTF-8 Validation|1"
+     ]
+    },
+    {
+     "slug": "careercraft-connais-toi-toi-meme-1ere-annee",
+     "title": "CareerCraft - Connais toi toi-même - 1ère année",
+     "module": "CareerCraft",
+     "day": 178,
+     "durationDays": 14,
+     "externalId": 3698,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%20Connais%20toi%20toi-m%C3%AAme%20-%201%C3%A8re%20ann%C3%A9e.md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. La synthèse des 360|5",
+      "1. SCHWARTZ Test|1",
+      "2. KEIRSEY Test|1",
+      "3. MBTI Test|1",
+      "4. Saven Test|1",
+      "5. Résumer les résultats des tests|6",
+      "6. DISC Test (optionnel)|1"
+     ]
+    },
+    {
+     "slug": "introduction-to-design-patterns-with-python",
+     "title": "Introduction to Design Patterns with Python",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 179,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/10-Introduction%20to%20Design%20Patterns%20with%20Python.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Factory — Extending a registry|1",
+      "1. Observer - Adding a new subscriber|1",
+      "2. Decorator - Adding a new wrapper|1",
+      "3. Design Patterns Quiz|1"
+     ]
+    },
+    {
+     "slug": "python-file-handling",
+     "title": "Python - File Handling",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 182,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/11-Python%20-%20File%20Handling.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Read file|1",
+      "1. Write to a file|1",
+      "2. Append to a file|1",
+      "3. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "python-serialization",
+     "title": "Python - Serialization",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 185,
+     "durationDays": 3,
+     "externalId": 3110,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/12-Python%20-%20Serialization.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Basic Serialization|5",
+      "1. Pickling Custom Classes|4",
+      "2. Converting CSV Data to JSON Format|2",
+      "3. Serializing and Deserializing with XML|3"
+     ]
+    },
+    {
+     "slug": "n-queens",
+     "title": "N Queens",
+     "module": "Algorithmes d'entretien",
+     "day": 185,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/06-N%20Queens.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. N queens|1"
+     ]
+    },
+    {
+     "slug": "python-debugging-strategies",
+     "title": "Python - Debugging Strategies",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 188,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/13-Python%20-%20Debugging%20Strategies.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Reading the Bug|1",
+      "1. Debugging with `print()`|1",
+      "2. First Steps with `pdb`|1",
+      "3. Following the Data|1",
+      "4. Debugging with `logging`|1",
+      "5. Defensive Debugging|1",
+      "6. Debugging Strategies Quiz|1"
+     ]
+    },
+    {
+     "slug": "sql-crud-operations",
+     "title": "SQL - CRUD Operations",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 191,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/14-SQL%20-%20CRUD%20Operations.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Understanding and Creating a Table|1",
+      "1. Inserting Data into a Table|1",
+      "2. Retrieving All Data from a Table|1",
+      "3. Selecting Specific Columns|1",
+      "4. Filtering Rows|1",
+      "5. Updating Rows|1",
+      "6. Deleting Rows|1",
+      "7. Ordering and Limiting Results|1",
+      "8. Aggregate Functions|1",
+      "9. Grouping Data with `GROUP BY`|1",
+      "10. Integrative Queries and Data Manipulation|1",
+      "11. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "tp-sql-manga-france",
+     "title": "TP - SQL - Manga [France]",
+     "module": "SQL Warrior",
+     "day": 191,
+     "durationDays": 4,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/SQL_Warrior/01-TP%20-%20SQL%20-%20Manga%20%5BFrance%5D.md",
+     "description": "Travaux pratiques SQL sur des bases complètes (manga, vélos, assurances, DVD, laboratoire).",
+     "tasks": [
+      "0. Quiz - Les commandes SQL de base|1",
+      "1. Exercice 1|1",
+      "2. Exercice 2|1",
+      "3. Exercice 3|1",
+      "4. Exercice 4|1",
+      "5. Exercice 5|1",
+      "6. Exercice 6|1",
+      "7. Exercice 7|1",
+      "8. Exercice 8|1",
+      "9. Exercice 9|1",
+      "10. Exercice 10|1",
+      "11. Exercice 11|1",
+      "12. Exercice 12|1",
+      "13. Exercice 13|1",
+      "14. Exercice 14|1",
+      "15. Exercice 15|1",
+      "16. Exercice 16|1",
+      "17. Exercice 17|1",
+      "18. Exercice 18|1",
+      "19. Exercice 19|1",
+      "20. Exercice 20|1"
+     ]
+    },
+    {
+     "slug": "rotate-2d-matrix",
+     "title": "Rotate 2D Matrix",
+     "module": "Algorithmes d'entretien",
+     "day": 192,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/07-Rotate%202D%20Matrix.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. Rotate 2D Matrix|1"
+     ]
+    },
+    {
+     "slug": "careercraft-github",
+     "title": "CareerCraft - Github",
+     "module": "CareerCraft",
+     "day": 192,
+     "durationDays": 14,
+     "externalId": 3590,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%20Github.md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. Ajouter une bio|1",
+      "1. Ajoute une photo|1",
+      "2. Ajouter une localisation|1",
+      "3. Épinglez vos projets les plus pertinents|1",
+      "4. Améliorez et soignez vos projets épinglés|6"
+     ]
+    },
+    {
+     "slug": "sql-joins-relationships",
+     "title": "SQL - Joins & Relationships",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 194,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/15-SQL%20-%20Joins%20%26%20Relationships.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Understanding Table Relationships|1",
+      "1. Retrieve Books with Their Authors|1",
+      "2. List All Authors and Their Books|1",
+      "3. List Students and Their Courses|1",
+      "4. List All Courses and Their Students|1",
+      "5. Find Students Enrolled in At Least One Course|1",
+      "6. Find Courses with Above-Average Enrollment|1",
+      "7. Retrieve Courses and Their Enrollment Count|1",
+      "8. Integrating Joins, Relationships, and Subqueries|1",
+      "9. SQL Joins & Relationships Quiz|1"
+     ]
+    },
+    {
+     "slug": "tp-sql-velos-france",
+     "title": "TP - SQL - Vélos [France]",
+     "module": "SQL Warrior",
+     "day": 195,
+     "durationDays": 4,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/SQL_Warrior/02-TP%20-%20SQL%20-%20V%C3%A9los%20%5BFrance%5D.md",
+     "description": "Travaux pratiques SQL sur des bases complètes (manga, vélos, assurances, DVD, laboratoire).",
+     "tasks": [
+      "0. Quiz|1",
+      "1. Exercice 1|1",
+      "2. Exercice 2|1",
+      "3. Exercice 3|1",
+      "4. Exercice 4|1",
+      "5. Exercice 5|1",
+      "6. Exercice 6|1",
+      "7. Exercice 7|1",
+      "8. Exercice 8|1",
+      "9. Exercice 9|1",
+      "10. Exercice 10|1",
+      "11. Exercice 11|1",
+      "12. Exercice 12|1",
+      "13. Exercice 13|1",
+      "14. Exercice 14|1",
+      "15. Exercice 15|1"
+     ]
+    },
+    {
+     "slug": "sql-database-design-normalization",
+     "title": "SQL: Database Design & Normalization",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 197,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/16-SQL%3A%20Database%20Design%20%26%20Normalization.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Diagnose and Normalize a Broken Academic Schema|1",
+      "1. Redesign an Order System from a Flat Table|1",
+      "2. Remove a Transitive Dependency from an Employee Table|1",
+      "3. Normalize a Conference Registration System|1",
+      "4. Quiz|1"
+     ]
+    },
+    {
+     "slug": "tp-sql-assurances-france",
+     "title": "TP - SQL - Assurances [France]",
+     "module": "SQL Warrior",
+     "day": 199,
+     "durationDays": 4,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/SQL_Warrior/03-TP%20-%20SQL%20-%20Assurances%20%5BFrance%5D.md",
+     "description": "Travaux pratiques SQL sur des bases complètes (manga, vélos, assurances, DVD, laboratoire).",
+     "tasks": [
+      "0. Quiz|1",
+      "1. Exercice 1|1",
+      "2. Exercice 2|1",
+      "3. Exercice 3|1",
+      "4. Exercice 4|1",
+      "5. Exercice 5|1",
+      "6. Exercice 6|1",
+      "7. Exercice 7|1",
+      "8. Exercice 8|1",
+      "9. Exercice 9|1",
+      "10. Exercice 10|1",
+      "11. Exercice 11|1",
+      "12. Exercice 12|1",
+      "13. Exercice 13|1",
+      "14. Exercice 14|1",
+      "15. Exercice 15|1"
+     ]
+    },
+    {
+     "slug": "making-change",
+     "title": "Making Change",
+     "module": "Algorithmes d'entretien",
+     "day": 199,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/08-Making%20Change.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. Change comes from within|1"
+     ]
+    },
+    {
+     "slug": "database-alternative-data-models-beyond-relational",
+     "title": "Database Alternative Data Models: Beyond Relational",
+     "module": "Ateliers PLD",
+     "day": 200,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-PLD_Activities/02-Database%20Alternative%20Data%20Models%3A%20Beyond%20Relational.md",
+     "description": "Ateliers en groupe : modélisation UML et modèles de données non relationnels.",
+     "tasks": [
+      "0. Phase 1 – Exploration and research|1",
+      "1. Phase 2 – Practical proof of concept|1",
+      "2. Phase 3 – Presentation and demo|1"
+     ]
+    },
+    {
+     "slug": "python-object-relational-mapping",
+     "title": "Python - Object-relational mapping",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 203,
+     "durationDays": 3,
+     "externalId": 2193,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/17-Python%20-%20Object-relational%20mapping.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Get all states|10",
+      "1. Filter states|11",
+      "2. Filter states by user input|13",
+      "3. SQL Injection...|11",
+      "4. Cities by states|10",
+      "5. All cities by state|13",
+      "6. First state model|10",
+      "7. All states via SQLAlchemy|10",
+      "8. First state|10",
+      "9. Contains `a`|12",
+      "10. Get a state|12",
+      "11. Add a new state|10",
+      "12. Update a state|10",
+      "13. Delete states|13",
+      "14. Cities in state|10",
+      "15. City relationship|1",
+      "16. List relationship|1",
+      "17. From city|1"
+     ]
+    },
+    {
+     "slug": "tp-sql-dvd-france",
+     "title": "TP - SQL - DVD [France]",
+     "module": "SQL Warrior",
+     "day": 203,
+     "durationDays": 4,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/SQL_Warrior/04-TP%20-%20SQL%20-%20DVD%20%5BFrance%5D.md",
+     "description": "Travaux pratiques SQL sur des bases complètes (manga, vélos, assurances, DVD, laboratoire).",
+     "tasks": [
+      "0. Exercice 1 — Lister les clients|1",
+      "1. Exercice 2 — Lister les DVD par titre|1",
+      "2. Exercice 3 — Trouver les clients de Loire-Atlantique|1",
+      "3. Exercice 4 — Trouver les clientes dont le prénom commence par A|1",
+      "4. Exercice 5 — Trouver les clients nés dans les années 70|1",
+      "5. Exercice 6 — Trouver les DVD de moins de deux heures|1",
+      "6. Exercice 7 — Compter les clients par civilité|1",
+      "7. Exercice 8 — Compter les DVD par genre|1",
+      "8. Exercice 9 — Compter les réalisateurs par pays|1",
+      "9. Exercice 10 — Calculer la durée moyenne des films par genre|1",
+      "10. Exercice 11 — Afficher les DVD avec leur genre|1",
+      "11. Exercice 12 — Afficher les DVD avec réalisateur, pays et genre|1",
+      "12. Exercice 13 — Lister les clients ayant loué en juin 2006|1",
+      "13. Exercice 14 — Afficher les locations avec client et réalisateur|1",
+      "14. Exercice 15 — Trouver les clients ayant loué des films de réalisateurs allemands en juin 2006|1",
+      "15. Exercice 16 — Trouver les films d’aventure loués par des clients nés dans les années 60|1",
+      "16. Exercice 17 — Compter et classer les clients par nombre de DVD loués|1",
+      "17. Exercice 18 — Analyse croisée : nombre de DVD par pays et par genre|1",
+      "18. Exercice 19 — Analyse croisée : nombre de clients par département et civilité|1",
+      "19. Exercice 20 — Analyse croisée : durée moyenne par pays et genre|1",
+      "20. Exercice 21 — Genres les plus loués|1",
+      "21. Exercice 22 — Chiffre d’affaires par facture|1",
+      "22. Quiz|1"
+     ]
+    },
+    {
+     "slug": "restful-api",
+     "title": "RESTful API",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 206,
+     "durationDays": 3,
+     "externalId": 3111,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/18-RESTful%20API.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Basics of HTTP/HTTPS|1",
+      "1. Consume data from an API using command line tools (curl)|1",
+      "2. Consuming and processing data from an API using Python|3",
+      "3. Develop a simple API using Python with the `http.server` module|4",
+      "4. Develop a Simple API using Python with Flask|5",
+      "5. API Security and Authentication Techniques|11"
+     ]
+    },
+    {
+     "slug": "star-wars-api",
+     "title": "Star Wars API",
+     "module": "Algorithmes d'entretien",
+     "day": 206,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/09-Star%20Wars%20API.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. Star Wars Characters|1"
+     ]
+    },
+    {
+     "slug": "careercraft-linkedin",
+     "title": "CareerCraft - LinkedIn",
+     "module": "CareerCraft",
+     "day": 206,
+     "durationDays": 14,
+     "externalId": 3588,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%20LinkedIn.md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. Créer un compte LinkedIn en utilisant une adresse email professionnelle|1",
+      "1. Ajouter une photo de profil professionnelle et une photo de couverture|2",
+      "2. Personnalise et partage l’URL de ton profil LinkedIn|2",
+      "3. Mettre à jour ton titre / ton accroche|1",
+      "4. Rédiger un résumé professionnel (section « À propos »)|2",
+      "5. Remplir la section Formation|4",
+      "6. Ajouter une section Expérience|4",
+      "7. Ajouter des contacts|1",
+      "8. Rejoindre des groupes|1",
+      "9. Ajouter des compétences|1",
+      "10. Ajouter des projets|1",
+      "11. Publier un post LinkedIn à propos de votre projet|1"
+     ]
+    },
+    {
+     "slug": "tp-sql-laboratoire-france",
+     "title": "TP - SQL - Laboratoire [France]",
+     "module": "SQL Warrior",
+     "day": 207,
+     "durationDays": 4,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/SQL_Warrior/05-TP%20-%20SQL%20-%20Laboratoire%20%5BFrance%5D.md",
+     "description": "Travaux pratiques SQL sur des bases complètes (manga, vélos, assurances, DVD, laboratoire).",
+     "tasks": [
+      "0. Exercice 1 — Afficher les clients|1",
+      "1. Exercice 2 — Filtrer les demandes prioritaires|1",
+      "2. Exercice 3 — Trier les échantillons reçus|1",
+      "3. Exercice 4 — Compter les échantillons|1",
+      "4. Exercice 5 — Calculer une température moyenne|1",
+      "5. Exercice 6 — Identifier les équipements récents|1",
+      "6. Exercice 7 — Lier les sites et les clients|1",
+      "7. Exercice 8 — Afficher les échantillons avec leur type|1",
+      "8. Exercice 9 — Afficher les analyses avec leur méthode|1",
+      "9. Exercice 10 — Afficher tous les échantillons avec leur résultat éventuel|1",
+      "10. Exercice 11 — Résultats complets des analyses|1",
+      "11. Exercice 12 — Compter les analyses par analyste|1",
+      "12. Exercice 13 — Repérer les paramètres non conformes|1",
+      "13. Exercice 14 — Nombre d’échantillons par client|1",
+      "14. Exercice 15 — Durée moyenne des analyses terminées par méthode|1",
+      "15. Exercice 16 — Analyses plus longues que la moyenne|1",
+      "16. Exercice 17 — Utiliser une CTE|1",
+      "17. Exercice 18 — Créer un statut lisible avec CASE|1",
+      "18. Exercice 19 — Créer une vue de résultats complets|1",
+      "19. Exercice 20 — Classer les analyses terminées par durée|1",
+      "20. Quiz|1"
+     ]
+    },
+    {
+     "slug": "python-async",
+     "title": "Python - Async",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 209,
+     "durationDays": 3,
+     "externalId": 2343,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/19-Python%20-%20Async.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. The basics of async|5",
+      "1. Let's execute multiple coroutines at the same time with async|7",
+      "2. Measure the runtime|4",
+      "3. Tasks|7",
+      "4. Tasks|7"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-non-technique-presentation-des-attendus",
+     "title": "RNCP - Préparation non-technique - Présentation des attendus",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 209,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/01-RNCP%20-%20Pr%C3%A9paration%20non-technique%20-%20Pr%C3%A9sentation%20des%20attendus.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Quiz validé !|1"
+     ]
+    },
+    {
+     "slug": "python-async-comprehension",
+     "title": "Python - Async Comprehension",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 212,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/20-Python%20-%20Async%20Comprehension.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Async Generator|1",
+      "1. Async Comprehensions|1",
+      "2. Run time for four parallel comprehensions|1"
+     ]
+    },
+    {
+     "slug": "island-perimeter",
+     "title": "Island Perimeter",
+     "module": "Algorithmes d'entretien",
+     "day": 213,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/10-Island%20Perimeter.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. Island Perimeter|1"
+     ]
+    },
+    {
+     "slug": "advanced-html",
+     "title": "Advanced HTML",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 215,
+     "durationDays": 3,
+     "externalId": 2138,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/21-Advanced%20HTML.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Create your first webpage|3",
+      "1. Structure your webpage|3",
+      "2. The head - meta charset, viewport, title, description, favicons|6",
+      "3. Simple header, main, footer|4",
+      "4. Aside|3",
+      "5. Section|7",
+      "6. Work, News, Testimonial articles|6",
+      "7. Navigation|1",
+      "8. Level 1 headings|2",
+      "9. Level 2 headings|7",
+      "10. Level 3 headings|8",
+      "11. styleguide|6",
+      "12. Paragraphs|4",
+      "13. styleguide paragraphs|5",
+      "14. Span|1",
+      "15. Div|9",
+      "16. Structure your sections|6",
+      "17. Comments|10",
+      "18. link your logo|2",
+      "19. Create new pages|3",
+      "20. Add links|8",
+      "21. Add social media links|2",
+      "22. \"Button\" links|3",
+      "23. Services, Works, Latest news links|6",
+      "24. List the links|2",
+      "25. Secondary navigation menu|3",
+      "26. Examples of lists for the styleguide|13",
+      "27. Separate content|2",
+      "28. Horizontal rule example|5",
+      "29. Client quotes|2",
+      "30. Examples of quotes|8",
+      "31. Address and latest news authors|2",
+      "32. Typography section - using the correct tags|7",
+      "33. Table|5",
+      "34. Details|10",
+      "35. Replace text logo with image logo|4",
+      "36. Add images to your sections|8",
+      "37. Social icons|2",
+      "38. Add a video player in the styleguide|8",
+      "39. Add an audio player in the styleguide|6",
+      "40. Add a iframe example in the styleguide|7"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-non-technique-methodologie-de-la-redaction-du-projet",
+     "title": "RNCP - Préparation non-technique - Méthodologie de la rédaction du projet",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 216,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/02-RNCP%20-%20Pr%C3%A9paration%20non-technique%20-%20M%C3%A9thodologie%20de%20la%20r%C3%A9daction%20du%20projet.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Manuel Review du dossier de projet (le rapport) - RNCP 5|1",
+      "1. Manuel Review du dossier de projet (le rapport) - RNCP 6|1"
+     ]
+    },
+    {
+     "slug": "advanced-css",
+     "title": "Advanced CSS",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 218,
+     "durationDays": 3,
+     "externalId": 2144,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/22-Advanced%20CSS.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Let's get some images!|1",
+      "1. Effortless transitions when scrolling|2",
+      "2. Do you know your color values?|6",
+      "3. Reuse and repeat. A programmer's life should be simple with variables|6",
+      "4. Variables for storing certain font types|7",
+      "5. Variables for the font size|8",
+      "6. Variables for the font-weight|5",
+      "7. Integrating Google Fonts into the CSS file|7",
+      "8. Defining line heights|5",
+      "9. Links are decorated by default, time to remove them|2",
+      "10. Centering the section titles|3",
+      "11. Add more styles to the section tagline|5",
+      "12. Adding more styling to the section title|2",
+      "13. Pseudo Classes|5",
+      "14. Resetting the CSS stylesheet for browser consistency|2",
+      "15. Add universal box-sizing|2",
+      "16. Styling the container|4",
+      "17. Adding padding to sections|13",
+      "18. Customizing the navbar|22",
+      "19. Grid styling and custom variables|16",
+      "20. Clear the context of the grid|4",
+      "21. Simplify the col- selector|4",
+      "22. Add a dark theme to sections|4",
+      "23. Fix issues for dark theme|4",
+      "24. Add background and hover state to services|8",
+      "25. Add border to the button|20",
+      "26. Add border radius to images|8",
+      "27. Styling the section hero|4",
+      "28. Fixing the header and menu navigation bar|13",
+      "29. Styling and custom properties for the nav|11",
+      "30. Fix the works section|28",
+      "31. Add quotes decoration on testimonials|9",
+      "32. Incorporating transitions|10"
+     ]
+    },
+    {
+     "slug": "prime-game",
+     "title": "Prime Game",
+     "module": "Algorithmes d'entretien",
+     "day": 220,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Algorithms/11-Prime%20Game.md",
+     "description": "Un exercice d'algorithmique par semaine, dans l'esprit des entretiens techniques.",
+     "tasks": [
+      "0. Prime Game|1"
+     ]
+    },
+    {
+     "slug": "careercraft-posture-professionnelle",
+     "title": "CareerCraft - Posture Professionnelle",
+     "module": "CareerCraft",
+     "day": 220,
+     "durationDays": 14,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%20Posture%20Professionnelle.md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. dump task|1"
+     ]
+    },
+    {
+     "slug": "javascript-warm-up",
+     "title": "JavaScript - Warm up",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 221,
+     "durationDays": 3,
+     "externalId": 2132,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/23-JavaScript%20-%20Warm%20up.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. First constant, first print|6",
+      "1. 3 languages|6",
+      "2. Arguments|8",
+      "3. Value of my argument|8",
+      "4. Create a sentence|8",
+      "5. An Integer|8",
+      "6. Loop to languages|11",
+      "7. I love C|8",
+      "8. Square|8",
+      "9. Add|8",
+      "10. Factorial|8",
+      "11. Second biggest!|11",
+      "12. Object|7",
+      "13. Add file|8",
+      "14. Const or not const|1",
+      "15. Call me Moby|1",
+      "16. Add me maybe|1",
+      "17. Increment object|1"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-non-technique-dossier-professionnel",
+     "title": "RNCP - Préparation non-technique - Dossier Professionnel",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 223,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/03-RNCP%20-%20Pr%C3%A9paration%20non-technique%20-%20Dossier%20Professionnel.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Manual Review du Dossier Professionnel|1"
+     ]
+    },
+    {
+     "slug": "javascript-dom-manipulation",
+     "title": "JavaScript DOM manipulation",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 224,
+     "durationDays": 3,
+     "externalId": 2868,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/24-JavaScript%20DOM%20manipulation.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Color Me|1",
+      "1. Click and turn red|5",
+      "2. Add `.red` class|5",
+      "3. Toggle classes|5",
+      "4. List of elements|5",
+      "5. Change the text|5",
+      "6. Star wars character|5",
+      "7. Star Wars movies|5",
+      "8. Say Hello!|5",
+      "9. List, add, remove|1",
+      "10. Say hello to everybody!|1"
+     ]
+    },
+    {
+     "slug": "python-server-side-rendering",
+     "title": "Python - Server-Side Rendering",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 227,
+     "durationDays": 3,
+     "externalId": 3143,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/25-Python%20-%20Server-Side%20Rendering.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Creating a Simple Templating Program|10",
+      "1. Creating a Basic HTML Template in Flask|4",
+      "2. Creating a Dynamic Template with Loops and Conditions in Flask|2",
+      "3. Displaying Data from JSON or CSV Files in Flask|5",
+      "4. Extending Dynamic Data Display to Include SQLite in Flask|9"
+     ]
+    },
+    {
+     "slug": "real-time-communication-with-websockets",
+     "title": "Real-time communication with WebSockets",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 230,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/26-Real-time%20communication%20with%20WebSockets.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Server|1",
+      "1. Client|1",
+      "2. Validation|1",
+      "3. Unicast|1",
+      "4. Broadcast|1",
+      "5. ASGI Integration|1",
+      "6. Browser Client|1",
+      "7. Quiz|1"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-non-technique-support-de-presentation-orale",
+     "title": "RNCP - Préparation non-technique - Support de présentation orale",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 230,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/04-RNCP%20-%20Pr%C3%A9paration%20non-technique%20-%20Support%20de%20pr%C3%A9sentation%20orale.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Manuel Review du support de la présentation|1"
+     ]
+    },
+    {
+     "slug": "ai-agents-in-python-local-agents-tools-and-basic-orchestration",
+     "title": "AI Agents in Python: Local Agents, Tools, and Basic Orchestration",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 233,
+     "durationDays": 4,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/27-AI%20Agents%20in%20Python%3A%20Local%20Agents%2C%20Tools%2C%20and%20Basic%20Orchestration.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Create the Project Structure|1",
+      "1. Set Up the Local Model Environment|1",
+      "2. Create Your First Agent|1",
+      "3. Add a Tool to Save Markdown Output|1",
+      "4. Add a Validation Tool|1",
+      "5. Create a Practice Designer Agent|1",
+      "6. Create a Reviewer Agent|1",
+      "7. Build the Sequential Workflow|1",
+      "8. Add Basic Error Handling and Configuration|1",
+      "9. Complete the README and Reflection|1",
+      "10. One-Step Revision|1",
+      "11. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "careercraft-preparation-des-entretiens",
+     "title": "CareerCraft - Préparation des entretiens",
+     "module": "CareerCraft",
+     "day": 234,
+     "durationDays": 14,
+     "externalId": 3700,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%20Pr%C3%A9paration%20des%20entretiens.md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. Préparation aux entretiens d’embauche|2"
+     ]
+    },
+    {
+     "slug": "mcp-servers-in-python-tools-resources-and-agent-integration",
+     "title": "MCP Servers in Python: Tools, Resources, and Agent Integration",
+     "module": "Core Engineering : Python, SQL, web",
+     "day": 237,
+     "durationDays": 4,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-Core_Engineering/28-MCP%20Servers%20in%20Python%3A%20Tools%2C%20Resources%2C%20and%20Agent%20Integration.md",
+     "description": "Python de A à Z (objets, fichiers, sérialisation, async), SQL et ORM, API REST, HTML/CSS/JS, rendu serveur, WebSockets, agents IA et serveurs MCP.",
+     "tasks": [
+      "0. Create the Project Structure|1",
+      "1. Explain the MCP Architecture in Your README|1",
+      "2. Create a Basic FastMCP Server|1",
+      "3. Create the Local Topic Dataset|1",
+      "4. Add Your First MCP Tool|1",
+      "5. Add a Topic Details Tool|1",
+      "6. Add a Read-Only MCP Resource|1",
+      "7. Test the Server with MCP Inspector or a FastMCP Client|1",
+      "8. Connect the MCP Server to a Simple Agent|1",
+      "9. Inspect or Configure a Third-Party MCP Server|1",
+      "10. Complete Documentation and Reflection|1",
+      "11. Optional Challenge - Add a Prompt Template|1",
+      "12. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-non-technique-methodologie-du-questionnaire-professionnel",
+     "title": "RNCP - Préparation non-technique - Méthodologie du questionnaire professionnel",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 237,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/05-RNCP%20-%20Pr%C3%A9paration%20non-technique%20-%20M%C3%A9thodologie%20du%20questionnaire%20professionnel.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Quiz Validé !|1"
+     ]
+    },
+    {
+     "slug": "introduction-to-responsible-use-of-ai-and-digital-tools",
+     "title": "Introduction to Responsible Use of AI and Digital Tools",
+     "module": "IA : introduction",
+     "day": 241,
+     "durationDays": 1,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-AI_introduction/01-Introduction%20to%20Responsible%20Use%20of%20AI%20and%20Digital%20Tools.md",
+     "description": "Usage responsable de l'IA, bases du prompting, fonctionnement et limites des grands modèles de langage.",
+     "tasks": [
+      "0. Observing Your Current Use of Digital Tools|1",
+      "1. Capabilities and Limitations of AI Tools|1",
+      "2. Assistance Versus Replacement of Thinking|1",
+      "3. Defining Personal Boundaries|1",
+      "4. Transparency and Disclosure|1",
+      "5. Concept Validation Quiz|1"
+     ]
+    },
+    {
+     "slug": "prompting-basics",
+     "title": "Prompting Basics",
+     "module": "IA : introduction",
+     "day": 242,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-AI_introduction/02-Prompting%20Basics.md",
+     "description": "Usage responsable de l'IA, bases du prompting, fonctionnement et limites des grands modèles de langage.",
+     "tasks": [
+      "0. Understanding Unfamiliar Code|1",
+      "1. Reviewing a Script Before Using It|1",
+      "2. Explaining a Risky Practice|1",
+      "3. Investigating an Error Message|1",
+      "4. Asking for Critical Feedback|1",
+      "5. Applying Prompting Outside of Software|1",
+      "6. Concept Validation Quiz|1"
+     ]
+    },
+    {
+     "slug": "rncp-5-introduction-pre-developpement-exemples-de-dossiers-rncp-5",
+     "title": "RNCP 5 - Introduction - Pré-développement + exemples de dossiers RNCP 5",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 244,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/06-RNCP%205%20-%20Introduction%20-%20Pr%C3%A9-d%C3%A9veloppement%20%2B%20exemples%20de%20dossiers%20RNCP%205.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Quiz validé !|1"
+     ]
+    },
+    {
+     "slug": "large-language-models-llms-models-capabilities-and-trade-offs",
+     "title": "Large Language Models (LLMs): Models, Capabilities, and Trade-offs",
+     "module": "IA : introduction",
+     "day": 245,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-AI_introduction/03-Large%20Language%20Models%20(LLMs)%3A%20Models%2C%20Capabilities%2C%20and%20Trade-offs.md",
+     "description": "Usage responsable de l'IA, bases du prompting, fonctionnement et limites des grands modèles de langage.",
+     "tasks": [
+      "0. Observing Differences Between Models|1",
+      "1. Comparing Models on a Software-Oriented Task|1",
+      "2. Observing Failure Modes and Hallucinations|1",
+      "3. Running a Local LLM with Ollama|1",
+      "4. Comparing Local and Remote Models|1",
+      "5. Choosing the Right Model for the Job|1",
+      "6. Concept Validation Quiz|1"
+     ]
+    },
+    {
+     "slug": "ide-workflow-integration",
+     "title": "IDE Workflow Integration",
+     "module": "IA pour développeurs",
+     "day": 248,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-AI_4_Devs/01-IDE%20Workflow%20Integration.md",
+     "description": "L'IA dans le quotidien du développeur : IDE, prototypage d'API, revue de code, maquettes, architecture, correction de code généré.",
+     "tasks": [
+      "0. Set the Scene: AI in the IDE - Many Tools, One Goal|1",
+      "1. Install VS Code + a Free AI Add-on|1",
+      "2. Try Completion and Chat in VS Code|1",
+      "3. Let the AI Run a Small Errand (Agent Mode)|1",
+      "4. Try a Second AI-IDE: Cursor|1",
+      "5. Generate a Tiny App with the Tool of Your Choice|1",
+      "6. The Trap: Stay in Control of the AI|1",
+      "7. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "careercraft-se-pitcher",
+     "title": "CareerCraft - Se pitcher",
+     "module": "CareerCraft",
+     "day": 248,
+     "durationDays": 14,
+     "externalId": 3591,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%20Se%20pitcher.md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. Expériences STAR|4"
+     ]
+    },
+    {
+     "slug": "api-prototyper",
+     "title": "API Prototyper",
+     "module": "IA pour développeurs",
+     "day": 251,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-AI_4_Devs/02-API%20Prototyper.md",
+     "description": "L'IA dans le quotidien du développeur : IDE, prototypage d'API, revue de code, maquettes, architecture, correction de code généré.",
+     "tasks": [
+      "0. Warm Up with Your AI Helper|1",
+      "1. Requirements in Plain Language|1",
+      "2. API Concept|1",
+      "3. Endpoints and Methods|1",
+      "4. OpenAPI Spec Generation|1",
+      "5. Data Schemas|1",
+      "6. Mock Responses and Testing|1",
+      "7. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-frontend-maquettage-design-responsive-css",
+     "title": "RNCP Preparation - Frontend - Maquettage & Design responsive & CSS",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 251,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/07-RNCP%20Preparation%20-%20Frontend%20-%20Maquettage%20%26%20Design%20responsive%20%26%20CSS.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Quiz Validé !|1"
+     ]
+    },
+    {
+     "slug": "ai-code-review",
+     "title": "AI Code Review",
+     "module": "IA pour développeurs",
+     "day": 254,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-AI_4_Devs/03-AI%20Code%20Review.md",
+     "description": "L'IA dans le quotidien du développeur : IDE, prototypage d'API, revue de code, maquettes, architecture, correction de code généré.",
+     "tasks": [
+      "0. Set the Scene: Code Review Made Friendly|1",
+      "1. Understand the Pull Request|1",
+      "2. Get the First AI Review|1",
+      "3. Build a Structured Review Table (in the Chat)|1",
+      "4. Get the Second AI Review|1",
+      "5. Compare All Three: AI #1, AI #2, and You|1",
+      "6. Write Better Review Comments (in the Chat)|1",
+      "7. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "ui-mockup-from-text",
+     "title": "UI Mockup from Text",
+     "module": "IA pour développeurs",
+     "day": 257,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-AI_4_Devs/04-UI%20Mockup%20from%20Text.md",
+     "description": "L'IA dans le quotidien du développeur : IDE, prototypage d'API, revue de code, maquettes, architecture, correction de code généré.",
+     "tasks": [
+      "0. Set the Scene: From Words to a Real-Looking Page|1",
+      "1. Describe Your App in Plain Words (with Two AIs)|1",
+      "2. Sketch Wireframes in the Chat|1",
+      "3. Generate the UI with Your First Tool|1",
+      "4. Compare, Refine, and Push Back|1",
+      "5. Generate the UI with a Second Tool|1",
+      "6. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-frontend-referencement-seo",
+     "title": "RNCP Preparation - Frontend - Référencement (SEO)",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 258,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/08-RNCP%20Preparation%20-%20Frontend%20-%20R%C3%A9f%C3%A9rencement%20(SEO).md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Quiz Validé !|1"
+     ]
+    },
+    {
+     "slug": "architecture-blueprint-assistant",
+     "title": "Architecture Blueprint Assistant",
+     "module": "IA pour développeurs",
+     "day": 260,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-AI_4_Devs/05-Architecture%20Blueprint%20Assistant.md",
+     "description": "L'IA dans le quotidien du développeur : IDE, prototypage d'API, revue de code, maquettes, architecture, correction de code généré.",
+     "tasks": [
+      "0. Set the Scene: Architecture is Drawing Before Building|1",
+      "1. Describe Your App Idea to Two AIs|1",
+      "2. Draw the Single-Block Version (Monolith)|1",
+      "3. Draw the Connected-Mini-Services Version (Microservices)|1",
+      "4. Compare the Two Designs (and the Two AIs)|1",
+      "5. Sketch the Data Relationships|1",
+      "6. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "careercraft-site-d-offres-d-emploi",
+     "title": "CareerCraft - Site d'offres d'emploi",
+     "module": "CareerCraft",
+     "day": 262,
+     "durationDays": 14,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%20Site%20d'offres%20d'emploi.md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. Quiz réussi !|1"
+     ]
+    },
+    {
+     "slug": "fix-the-ai-generated-code",
+     "title": "Fix the AI-Generated Code",
+     "module": "IA pour développeurs",
+     "day": 263,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.E.I.P.-AI_4_Devs/06-Fix%20the%20AI-Generated%20Code.md",
+     "description": "L'IA dans le quotidien du développeur : IDE, prototypage d'API, revue de code, maquettes, architecture, correction de code généré.",
+     "tasks": [
+      "0. Set the Scene: AI Helps, but Never Trust It Blindly|1",
+      "1. Read the Code with Your First AI Helper|1",
+      "2. Find the Problems with Both AIs|1",
+      "3. Cross-Check with a Second AI Helper|1",
+      "4. Understand Each Fix (Without Coding Yourself)|1",
+      "5. The Trap: Test the AI's Confidence|1",
+      "6. Final Quiz|1"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-frontend-accessibilite",
+     "title": "RNCP Preparation - Frontend - Accessibilité",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 265,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/09-RNCP%20Preparation%20-%20Frontend%20-%20Accessibilit%C3%A9.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Quiz Validé !|1"
+     ]
+    },
+    {
+     "slug": "hbntory-inventory-management-platform",
+     "title": "HBntory - Inventory Management Platform",
+     "module": "HBntory",
+     "day": 266,
+     "durationDays": 14,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/S.EI.P.-HBntory/01-HBntory%20-%20Inventory%20Management%20Platform.md",
+     "description": "Projet de synthèse : plateforme de gestion d'inventaire.",
+     "tasks": [
+      "0. Architecture and Planning|1",
+      "1. Database Design and Backoffice Foundation|1",
+      "2. Backoffice Authentication and Authorization|1",
+      "3. Backoffice Functionalities|1",
+      "4. Product MCP Server|1",
+      "5. AI Query Service|1",
+      "6. Client Web Interface|1",
+      "7. Integration, Testing, and Documentation|1",
+      "8. Project Presentation|1",
+      "9. Optional Stretch Goals|1"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-frontend-tester-la-partie-frontend-d-une-application-web",
+     "title": "RNCP Preparation - Frontend - Tester la partie frontend d'une application web",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 272,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/10-RNCP%20Preparation%20-%20Frontend%20-%20Tester%20la%20partie%20frontend%20d'une%20application%20web.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Quiz Validé !|1"
+     ]
+    },
+    {
+     "slug": "careercraft-site-personnel-optionel",
+     "title": "CareerCraft - Site personnel (Optionel)",
+     "module": "CareerCraft",
+     "day": 276,
+     "durationDays": 14,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%20Site%20personnel%20(Optionel).md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. Research, Choose a Template & Host Your Website|1",
+      "1. About Me Section|1",
+      "2. Skills|1",
+      "3. Projects|1",
+      "4. Resume (CV) section|1",
+      "5. Contact & online presence|1",
+      "6. Final review and improvements|1"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-frontend-rgpd",
+     "title": "RNCP Preparation - Frontend - RGPD",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 279,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/11-RNCP%20Preparation%20-%20Frontend%20-%20RGPD.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Quiz Validé !|1"
+     ]
+    },
+    {
+     "slug": "mysql-advanced",
+     "title": "MySQL advanced",
+     "module": "Trimestre 3 : bases de données, JavaScript, Node",
+     "day": 280,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/T3_S.E.I.P./01-MySQL%20advanced.md",
+     "description": "MySQL avancé, pagination, NoSQL, JavaScript ES6, TypeScript, Node.js et tests unitaires.",
+     "tasks": [
+      "0. We are all unique!|1",
+      "1. In and not out|1",
+      "2. Best band ever!|1",
+      "3. Old school band|1",
+      "4. Buy buy buy|1",
+      "5. Email validation to sent|1",
+      "6. Add bonus|1",
+      "7. Average score|1",
+      "8. Optimize simple search|1",
+      "9. Optimize search and score|1",
+      "10. Safe divide|1",
+      "11. No table for a meeting|1",
+      "12. Average weighted score|1",
+      "13. Average weighted score for all!|1"
+     ]
+    },
+    {
+     "slug": "portfolio-project-team-formation-brainstorming-and-mvp-stage-1-france",
+     "title": "Portfolio Project - Team Formation, Brainstorming and MVP (Stage 1 - France)",
+     "module": "Portfolio",
+     "day": 280,
+     "durationDays": 5,
+     "externalId": 3658,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/Portfolio%20Foundations-V3-France/01-Portfolio%20Project%20-%20Team%20Formation%2C%20Brainstorming%20and%20MVP%20(Stage%201%20-%20France).md",
+     "description": "Projet portfolio en équipe : constitution, planification, documentation technique.",
+     "tasks": [
+      "0. Team Formation & roles definition|1",
+      "1. Brainstorming and Idea evaluation|1",
+      "2. Decision and Refinement|1",
+      "3. The documentation|22"
+     ]
+    },
+    {
+     "slug": "pagination",
+     "title": "Pagination",
+     "module": "Trimestre 3 : bases de données, JavaScript, Node",
+     "day": 283,
+     "durationDays": 3,
+     "externalId": 2351,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/T3_S.E.I.P./02-Pagination.md",
+     "description": "MySQL avancé, pagination, NoSQL, JavaScript ES6, TypeScript, Node.js et tests unitaires.",
+     "tasks": [
+      "0. Simple helper function|3",
+      "1. Simple pagination|4",
+      "2. Hypermedia pagination|4",
+      "3. Deletion-resilient hypermedia pagination|4"
+     ]
+    },
+    {
+     "slug": "portfolio-project-project-planning-stage-2-france",
+     "title": "Portfolio Project - Project Planning (Stage 2 - France)",
+     "module": "Portfolio",
+     "day": 285,
+     "durationDays": 5,
+     "externalId": 3663,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/Portfolio%20Foundations-V3-France/02-Portfolio%20Project%20-%20Project%20Planning%20(Stage%202%20-%20France).md",
+     "description": "Projet portfolio en équipe : constitution, planification, documentation technique.",
+     "tasks": [
+      "0. Develop a High-Level Plan|1",
+      "1. Share your project planning|10"
+     ]
+    },
+    {
+     "slug": "nosql",
+     "title": "NoSQL",
+     "module": "Trimestre 3 : bases de données, JavaScript, Node",
+     "day": 286,
+     "durationDays": 3,
+     "externalId": 2234,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/T3_S.E.I.P./03-NoSQL.md",
+     "description": "MySQL avancé, pagination, NoSQL, JavaScript ES6, TypeScript, Node.js et tests unitaires.",
+     "tasks": [
+      "0. List all databases|9",
+      "1. Create a database|8",
+      "2. Insert document|8",
+      "3. All documents|9",
+      "4. All matches|11",
+      "5. Count|9",
+      "6. Update|11",
+      "7. Delete by match|11",
+      "8. List all documents in Python|9",
+      "9. Insert a document in Python|14",
+      "10. Change school topics|11",
+      "11. Where can I learn Python?|13",
+      "12. Log stats|12",
+      "13. Regex filter|1",
+      "14. Top students|1",
+      "15. Log stats - new version|1"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-backend-securite-infrastructure-tests",
+     "title": "RNCP Preparation - Backend - Sécurité, Infrastructure & tests",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 286,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/12-RNCP%20Preparation%20-%20Backend%20-%20S%C3%A9curit%C3%A9%2C%20Infrastructure%20%26%20tests.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Quiz Validé !|1"
+     ]
+    },
+    {
+     "slug": "es6-basics",
+     "title": "ES6 Basics",
+     "module": "Trimestre 3 : bases de données, JavaScript, Node",
+     "day": 289,
+     "durationDays": 3,
+     "externalId": 2345,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/T3_S.E.I.P./04-ES6%20Basics.md",
+     "description": "MySQL avancé, pagination, NoSQL, JavaScript ES6, TypeScript, Node.js et tests unitaires.",
+     "tasks": [
+      "0. Const or let?|5",
+      "1. Block Scope|2",
+      "2. Arrow functions|2",
+      "3. Parameter defaults|4",
+      "4. Rest parameter syntax for functions|2",
+      "5. The wonders of spread syntax|2",
+      "6. Take advantage of template literals|2",
+      "7. Object property value shorthand syntax|2",
+      "8. No need to create empty objects before adding in properties|2",
+      "9. ES6 method properties|2",
+      "10. For...of Loops|2",
+      "11. Iterator|1",
+      "12. Let's create a report object|1",
+      "13. Iterating through report objects|1",
+      "14. Iterate through object|1"
+     ]
+    },
+    {
+     "slug": "careercraft-tableau-de-prospection",
+     "title": "CareerCraft - Tableau de prospection",
+     "module": "CareerCraft",
+     "day": 290,
+     "durationDays": 14,
+     "externalId": 3593,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/CareerCraft-Pr%C3%A9paration_des_entretiens/CareerCraft%20-%20Tableau%20de%20prospection.md",
+     "description": "Préparer sa recherche : connaissance de soi, CV, LinkedIn, GitHub, pitch, entretiens, prospection.",
+     "tasks": [
+      "0. Suivi des candidatures|1"
+     ]
+    },
+    {
+     "slug": "portfolio-project-technical-documentation-stage-3",
+     "title": "Portfolio Project - Technical Documentation (Stage 3)",
+     "module": "Portfolio",
+     "day": 290,
+     "durationDays": 19,
+     "externalId": 3391,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/Portfolio%20Foundations-V3-France/03-Portfolio%20Project%20-%20Technical%20Documentation%20(Stage%203).md",
+     "description": "Projet portfolio en équipe : constitution, planification, documentation technique.",
+     "tasks": [
+      "0. Define User Stories and Mockups|1",
+      "1. Design System Architecture|1",
+      "2. Define Components, Classes, and Database Design|1",
+      "3. Create High-Level Sequence Diagrams|1",
+      "4. Document External and Internal APIs|1",
+      "5. Plan SCM and QA Strategies|1",
+      "6. Deliverable: Technical Documentation|40"
+     ]
+    },
+    {
+     "slug": "es6-classes",
+     "title": "ES6 classes",
+     "module": "Trimestre 3 : bases de données, JavaScript, Node",
+     "day": 292,
+     "durationDays": 3,
+     "externalId": 2347,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/T3_S.E.I.P./05-ES6%20classes.md",
+     "description": "MySQL avancé, pagination, NoSQL, JavaScript ES6, TypeScript, Node.js et tests unitaires.",
+     "tasks": [
+      "0. You used to attend a place like this at some point|1",
+      "1. Let's make some classrooms|2",
+      "2. A Course, Getters, and Setters|1",
+      "3. Methods, static methods, computed methods names..... MONEY|2",
+      "4. Pricing|2",
+      "5. A Building|1",
+      "6. Inheritance|1",
+      "7. Airport|1",
+      "8. Primitive - Holberton Class|2",
+      "9. Hoisting|3",
+      "10. Vroom|2",
+      "11. EVCar|1"
+     ]
+    },
+    {
+     "slug": "rncp-simulation-de-l-entretien-final",
+     "title": "RNCP - Simulation de l'entretien final",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 293,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/13-RNCP%20-%20Simulation%20de%20l'entretien%20final.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Vision et compréhension du métier|1",
+      "1. Représentation du métier et des activités|1",
+      "2. Appropriation de la culture professionnelle|1"
+     ]
+    },
+    {
+     "slug": "es6-promises",
+     "title": "ES6 Promises",
+     "module": "Trimestre 3 : bases de données, JavaScript, Node",
+     "day": 295,
+     "durationDays": 3,
+     "externalId": 2346,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/T3_S.E.I.P./06-ES6%20Promises.md",
+     "description": "MySQL avancé, pagination, NoSQL, JavaScript ES6, TypeScript, Node.js et tests unitaires.",
+     "tasks": [
+      "0. Keep every promise you make and only make promises you can keep|1",
+      "1. Don't make a promise...if you know you can't keep it|2",
+      "2. Catch me if you can!|3",
+      "3. Handle multiple successful promises|3",
+      "4. Simple promise|1",
+      "5. Reject the promises|1",
+      "6. Handle multiple promises|1",
+      "7. Load balancer|1",
+      "8. Throw an error|2",
+      "9. Throw error / try catch|1",
+      "10. Await / Async|1"
+     ]
+    },
+    {
+     "slug": "typescript",
+     "title": "Typescript",
+     "module": "Trimestre 3 : bases de données, JavaScript, Node",
+     "day": 298,
+     "durationDays": 3,
+     "externalId": 2352,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/T3_S.E.I.P./07-Typescript.md",
+     "description": "MySQL avancé, pagination, NoSQL, JavaScript ES6, TypeScript, Node.js et tests unitaires.",
+     "tasks": [
+      "0. Creating an interface for a student|5",
+      "1. Let's build a Teacher interface|6",
+      "2. Extending the Teacher class|2",
+      "3. Printing teachers|4",
+      "4. Writing a class|7",
+      "5. Advanced types Part 1|6",
+      "6. Creating functions specific to employees|3",
+      "7. String literal types|3",
+      "8. Ambient Namespaces|9",
+      "9. Namespace & Declaration merging|8",
+      "10. Update task_4/js/main.ts|1",
+      "11. Brand convention & Nominal typing|5"
+     ]
+    },
+    {
+     "slug": "rncp-preparation-backend-conception-et-developpement-de-base-de-donnees",
+     "title": "RNCP Preparation - Backend - Conception et développement de Base De Données",
+     "module": "RNCP 5 : Développeur Web et Web Mobile",
+     "day": 300,
+     "durationDays": 7,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/RNCP-5-Parcours-de-pr%C3%A9paration/14-RNCP%20Preparation%20-%20Backend%20-%20Conception%20et%20d%C3%A9veloppement%20de%20Base%20De%20Donn%C3%A9es.md",
+     "description": "Préparation au titre RNCP niveau 5 Développeur Web et Web Mobile (DWWM) : attendus, dossier de projet, dossier professionnel, soutenance, et révisions techniques (front, back, sécurité, bases de données) jusqu'à la simulation d'entretien final.",
+     "tasks": [
+      "0. Quiz Validé !|1"
+     ]
+    },
+    {
+     "slug": "nodejs-basics",
+     "title": "NodeJS Basics",
+     "module": "Trimestre 3 : bases de données, JavaScript, Node",
+     "day": 301,
+     "durationDays": 3,
+     "externalId": 2371,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/T3_S.E.I.P./08-NodeJS%20Basics.md",
+     "description": "MySQL avancé, pagination, NoSQL, JavaScript ES6, TypeScript, Node.js et tests unitaires.",
+     "tasks": [
+      "0. Executing basic javascript with Node JS|2",
+      "1. Using Process stdin|3",
+      "2. Reading a file synchronously with Node JS|3",
+      "3. Reading a file asynchronously with Node JS|3",
+      "4. Create a small HTTP server using Node's HTTP module|3",
+      "5. Create a more complex HTTP server using Node's HTTP module|4",
+      "6. Create a small HTTP server using Express|3",
+      "7. Create a more complex HTTP server using Express|4",
+      "8. Organize a complex HTTP server using Express|7"
+     ]
+    },
+    {
+     "slug": "unittests-in-js",
+     "title": "Unittests in JS",
+     "module": "Trimestre 3 : bases de données, JavaScript, Node",
+     "day": 304,
+     "durationDays": 3,
+     "sourceUrl": "https://github.com/EvaGLN/kickstart-holberton-projects/blob/main/T3_S.E.I.P./09-Unittests%20in%20JS.md",
+     "description": "MySQL avancé, pagination, NoSQL, JavaScript ES6, TypeScript, Node.js et tests unitaires.",
+     "tasks": [
+      "0. Basic test with Mocha and Node assertion library|1",
+      "1. Combining descriptions|1",
+      "2. Basic test using Chai assertion library|1",
+      "3. Spies|1",
+      "4. Stubs|1",
+      "5. Hooks|1",
+      "6. Async tests with done|1",
+      "7. Skip|1",
+      "8. Basic Integration testing|1",
+      "9. Regex integration testing|1",
+      "10. Deep equality & Post integration testing|1"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "machine-learning",
+   "name": "Machine Learning",
+   "summary": "Spécialisation Machine Learning à temps plein : mathématiques, réseaux de neurones, vision, NLP, apprentissage par renforcement, données et cycle de vie d'un modèle. Environ 9 mois.",
+   "projects": [
+    {
+     "slug": "linear-algebra",
+     "title": "Linear Algebra",
+     "day": 0,
+     "durationDays": 3,
+     "externalId": 2275
+    },
+    {
+     "slug": "plotting",
+     "title": "Plotting",
+     "day": 3,
+     "durationDays": 2,
+     "externalId": 2280
+    },
+    {
+     "slug": "calculus",
+     "title": "Calculus",
+     "day": 10,
+     "durationDays": 7,
+     "externalId": 2278
+    },
+    {
+     "slug": "decision-tree-random-forest",
+     "title": "Decision Tree & Random Forest",
+     "day": 17,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "classification-using-neural-networks",
+     "title": "Classification Using Neural Networks",
+     "day": 24,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "tensorflow-2-keras",
+     "title": "Tensorflow 2 & Keras",
+     "day": 31,
+     "durationDays": 2,
+     "externalId": 2300
+    },
+    {
+     "slug": "optimization",
+     "title": "Optimization",
+     "day": 38,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "error-analysis",
+     "title": "Error Analysis",
+     "day": 45,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "regularization",
+     "title": "Regularization",
+     "day": 52,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "convolutions-and-pooling",
+     "title": "Convolutions and Pooling",
+     "day": 59,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "convolutional-neural-networks",
+     "title": "Convolutional Neural Networks",
+     "day": 66,
+     "durationDays": 7,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "transfer-learning",
+     "title": "Transfer Learning",
+     "day": 66,
+     "durationDays": 16,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "deep-convolutional-architectures",
+     "title": "Deep Convolutional Architectures",
+     "day": 73,
+     "durationDays": 14,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "object-detection",
+     "title": "Object Detection",
+     "day": 87,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "neural-style-transfer",
+     "title": "Neural Style Transfer",
+     "day": 94,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "probability",
+     "title": "Probability",
+     "day": 101,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "advanced-linear-algebra",
+     "title": "Advanced Linear Algebra",
+     "day": 108,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "multivariate-probability",
+     "title": "Multivariate Probability",
+     "day": 115,
+     "durationDays": 1,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "bayesian-probability",
+     "title": "Bayesian Probability",
+     "day": 116,
+     "durationDays": 6,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "dimensionality-reduction",
+     "title": "Dimensionality Reduction",
+     "day": 122,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "clustering",
+     "title": "Clustering",
+     "day": 129,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "hyperparameter-tuning",
+     "title": "Hyperparameter Tuning",
+     "day": 136,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "autoencoders",
+     "title": "Autoencoders",
+     "day": 143,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "gans",
+     "title": "GANs",
+     "day": 150,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "rnns",
+     "title": "RNNs",
+     "day": 157,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "time-series-forecasting",
+     "title": "Time Series Forecasting",
+     "day": 164,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "natural-language-processing-word-embeddings",
+     "title": "Natural Language Processing - Word Embeddings",
+     "day": 171,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "natural-language-processing-evaluation-metrics",
+     "title": "Natural Language Processing - Evaluation Metrics",
+     "day": 178,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "attention",
+     "title": "Attention",
+     "day": 185,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "transformer-applications",
+     "title": "Transformer Applications",
+     "day": 192,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "qa-bot",
+     "title": "QA Bot",
+     "day": 199,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "q-learning",
+     "title": "Q-learning",
+     "day": 206,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "deep-q-learning",
+     "title": "Deep Q-learning",
+     "day": 213,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "temporal-difference",
+     "title": "Temporal Difference",
+     "day": 220,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "policy-gradients",
+     "title": "Policy Gradients",
+     "day": 227,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "pandas",
+     "title": "Pandas",
+     "day": 234,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "data-collection-apis",
+     "title": "Data Collection - APIs",
+     "day": 241,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "databases",
+     "title": "Databases",
+     "day": 248,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "data-preprocessing",
+     "title": "Data Preprocessing",
+     "day": 255,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "data-augmentation",
+     "title": "Data Augmentation",
+     "day": 262,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    },
+    {
+     "slug": "ml-life-cycle",
+     "title": "ML Life Cycle",
+     "day": 269,
+     "durationDays": 2,
+     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "locked": true,
+     "tasks": []
+    }
+   ]
+  }
+ ]
+}

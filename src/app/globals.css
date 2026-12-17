@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+/* Thème sombre inspiré de Kaizen : fond noir, cartes graphite, accents irisés */
+:root {
+  --background: #000000;
+  --foreground: #f4f4f5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: #0f0f11;
+  --color-surface-2: #18181b;
+  --color-line: #1f1f23;
+  --color-muted: #7c7c86;
+  --color-soft: #b8b8c0;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  color-scheme: dark;
+}
+
+::selection {
+  background: rgb(167 139 250 / 0.35);
+}
+
+/* Bouton principal : pilule blanche, texte noir */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+.btn:hover {
+  background: #e4e4e7;
+}
+.btn:disabled {
+  opacity: 0.6;
+}
+
+/* Rond noir avec une coche ou une flèche, à droite d'un bouton blanc */
+.btn-dot {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-right: -0.5rem;
+  border-radius: 9999px;
+  background: #000;
+  color: #fff;
+  font-size: 0.7rem;
+}
+
+/* Visuel irisé (dégradés CSS, sans image) */
+/* La position (relative ou absolute) est donnée par les classes Tailwind de l'élément */
+.iris {
+  overflow: hidden;
+  background:
+    radial-gradient(60% 80% at 70% 30%, rgb(255 255 255 / 0.55), transparent 60%),
+    conic-gradient(from 200deg at 60% 55%, #0b0b0d, #3b82f6 12%, #a78bfa 22%, #f0abfc 30%, #fdba74 38%, #0b0b0d 48%, #1e1e24 62%, #93c5fd 74%, #0b0b0d 86%);
+  filter: saturate(1.1);
+}
+.iris::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(115deg, rgb(255 255 255 / 0.08) 0 2px, transparent 2px 22px),
+    linear-gradient(90deg, rgb(0 0 0 / 0.75), transparent 55%);
+  mix-blend-mode: overlay;
+}
+
+/* Dégradé des barres de progression */
+.grad {
+  background: linear-gradient(90deg, #60a5fa, #a78bfa, #f0abfc, #fdba74);
+}
+
+.md code {
+  font-family: var(--font-geist-mono);
+  font-size: 0.85em;
+  background: #1f1f23;
+  color: #e4e4e7;
+  border-radius: 6px;
+  padding: 1px 6px;
+}
+.md a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
