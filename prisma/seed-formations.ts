@@ -55,14 +55,15 @@ async function main() {
         update: p.description === undefined ? fields : { ...fields, description: p.description },
       });
       for (const raw of p.tasks ?? []) {
-        const [, num, title, pts] = raw.match(/^(\d+)\.\s*(.*)\|(\d+)$/) ?? [];
+        // "numéro. titre|points" ou "numéro. titre|points|fichier attendu"
+        const [, num, title, pts, file] = raw.match(/^(\d+)\.\s*(.+?)\|(\d+)(?:\|(.*))?$/) ?? [];
         if (!num) throw new Error(`Tâche illisible dans ${p.slug} : ${raw}`);
         const task = {
           title,
           points: Number(pts),
           body: p.sourceUrl ? "Consigne détaillée : voir la fiche du projet (lien « Fiche source »)." : "Consigne détaillée : voir l'énoncé original.",
           mandatory: true,
-          files: "",
+          files: file ?? "",
           checkType: "manual",
           checkSpec: "[]",
         };

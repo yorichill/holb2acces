@@ -2813,18 +2813,61 @@
      "title": "Decision Tree & Random Forest",
      "day": 17,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Build decision tree|1|0-build_decision_tree.py",
+      "1. Build decision tree|1|1-build_decision_tree.py",
+      "2. Build decision tree|1|2-build_decision_tree.py",
+      "3. Build decision tree|1|3-build_decision_tree.py",
+      "4. Build decision tree|1|4-build_decision_tree.py",
+      "5. Build decision tree|1|5-build_decision_tree.py",
+      "6. Build decision tree|1|6-build_decision_tree.py",
+      "7. Build decision tree|1|7-build_decision_tree.py",
+      "8. Build decision tree|1|8-build_decision_tree.py",
+      "9. Random forest|1|9-random_forest.py",
+      "10. Isolation tree|1|10-isolation_tree.py",
+      "11. Isolation forest|1|11-isolation_forest.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/decision_tree"
     },
     {
      "slug": "classification-using-neural-networks",
      "title": "Classification Using Neural Networks",
      "day": 24,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Neuron|1|0-neuron.py",
+      "1. Neuron|1|1-neuron.py",
+      "2. Neuron|1|2-neuron.py",
+      "3. Neuron|1|3-neuron.py",
+      "4. Neuron|1|4-neuron.py",
+      "5. Neuron|1|5-neuron.py",
+      "6. Neuron|1|6-neuron.py",
+      "7. Neuron|1|7-neuron.py",
+      "8. Neural network|1|8-neural_network.py",
+      "9. Neural network|1|9-neural_network.py",
+      "10. Neural network|1|10-neural_network.py",
+      "11. Neural network|1|11-neural_network.py",
+      "12. Neural network|1|12-neural_network.py",
+      "13. Neural network|1|13-neural_network.py",
+      "14. Neural network|1|14-neural_network.py",
+      "15. Neural network|1|15-neural_network.py",
+      "16. Deep neural network|1|16-deep_neural_network.py",
+      "17. Deep neural network|1|17-deep_neural_network.py",
+      "18. Deep neural network|1|18-deep_neural_network.py",
+      "19. Deep neural network|1|19-deep_neural_network.py",
+      "20. Deep neural network|1|20-deep_neural_network.py",
+      "21. Deep neural network|1|21-deep_neural_network.py",
+      "22. Deep neural network|1|22-deep_neural_network.py",
+      "23. Deep neural network|1|23-deep_neural_network.py",
+      "24. One hot encode|1|24-one_hot_encode.py",
+      "25. One hot decode|1|25-one_hot_decode.py",
+      "26. Deep neural network|1|26-deep_neural_network.py",
+      "27. Deep neural network|1|27-deep_neural_network.py",
+      "28. Deep neural network|1|28-deep_neural_network.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/classification"
     },
     {
      "slug": "tensorflow-2-keras",
@@ -2838,295 +2881,554 @@
      "title": "Optimization",
      "day": 38,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Norm constants|1|0-norm_constants.py",
+      "1. Normalize|1|1-normalize.py",
+      "2. Shuffle data|1|2-shuffle_data.py",
+      "3. Mini batch|1|3-mini_batch.py",
+      "4. Moving average|1|4-moving_average.py",
+      "5. Momentum|1|5-momentum.py",
+      "6. Momentum|1|6-momentum.py",
+      "7. RMSProp|1|7-RMSProp.py",
+      "8. RMSProp|1|8-RMSProp.py",
+      "9. Adam|1|9-Adam.py",
+      "10. Adam|1|10-Adam.py",
+      "11. Learning rate decay|1|11-learning_rate_decay.py",
+      "12. Learning rate decay|1|12-learning_rate_decay.py",
+      "13. Batch norm|1|13-batch_norm.py",
+      "14. Batch norm|1|14-batch_norm.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/optimization"
     },
     {
      "slug": "error-analysis",
      "title": "Error Analysis",
      "day": 45,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Create confusion|1|0-create_confusion.py",
+      "1. Sensitivity|1|1-sensitivity.py",
+      "2. Precision|1|2-precision.py",
+      "3. Specificity|1|3-specificity.py",
+      "4. F1 score|1|4-f1_score.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/error_analysis"
     },
     {
      "slug": "regularization",
      "title": "Regularization",
      "day": 52,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. L2 reg cost|1|0-l2_reg_cost.py",
+      "1. L2 reg gradient descent|1|1-l2_reg_gradient_descent.py",
+      "2. L2 reg cost|1|2-l2_reg_cost.py",
+      "3. L2 reg create layer|1|3-l2_reg_create_layer.py",
+      "4. Dropout forward prop|1|4-dropout_forward_prop.py",
+      "5. Dropout gradient descent|1|5-dropout_gradient_descent.py",
+      "6. Dropout create layer|1|6-dropout_create_layer.py",
+      "7. Early stopping|1|7-early_stopping.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/regularization"
     },
     {
      "slug": "convolutions-and-pooling",
      "title": "Convolutions and Pooling",
      "day": 59,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Fondations mathématiques du machine learning : algèbre linéaire, probabilités et statistiques.",
+     "tasks": [
+      "0. Convolve grayscale valid|1|0-convolve_grayscale_valid.py",
+      "1. Convolve grayscale same|1|1-convolve_grayscale_same.py",
+      "2. Convolve grayscale padding|1|2-convolve_grayscale_padding.py",
+      "3. Convolve grayscale|1|3-convolve_grayscale.py",
+      "4. Convolve channels|1|4-convolve_channels.py",
+      "5. Convolve|1|5-convolve.py",
+      "6. Pool|1|6-pool.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/math/convolutions_and_pooling"
     },
     {
      "slug": "convolutional-neural-networks",
      "title": "Convolutional Neural Networks",
      "day": 66,
      "durationDays": 7,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Conv forward|1|0-conv_forward.py",
+      "1. Pool forward|1|1-pool_forward.py",
+      "2. Conv backward|1|2-conv_backward.py",
+      "3. Pool backward|1|3-pool_backward.py",
+      "5. Lenet5|1|5-lenet5.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/cnn"
     },
     {
      "slug": "transfer-learning",
      "title": "Transfer Learning",
      "day": 66,
      "durationDays": 16,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Transfer|1|0-transfer.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/transfer_learning"
     },
     {
      "slug": "deep-convolutional-architectures",
      "title": "Deep Convolutional Architectures",
      "day": 73,
      "durationDays": 14,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Inception block|1|0-inception_block.py",
+      "1. Inception network|1|1-inception_network.py",
+      "2. Identity block|1|2-identity_block.py",
+      "3. Projection block|1|3-projection_block.py",
+      "4. Resnet50|1|4-resnet50.py",
+      "5. Dense block|1|5-dense_block.py",
+      "6. Transition layer|1|6-transition_layer.py",
+      "7. Densenet121|1|7-densenet121.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/deep_cnns"
     },
     {
      "slug": "object-detection",
      "title": "Object Detection",
      "day": 87,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Yolo|1|0-yolo.py",
+      "1. Yolo|1|1-yolo.py",
+      "2. Yolo|1|2-yolo.py",
+      "3. Yolo|1|3-yolo.py",
+      "4. Yolo|1|4-yolo.py",
+      "5. Yolo|1|5-yolo.py",
+      "6. Yolo|1|6-yolo.py",
+      "7. Yolo|1|7-yolo.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/object_detection"
     },
     {
      "slug": "neural-style-transfer",
      "title": "Neural Style Transfer",
      "day": 94,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Neural style|1|0-neural_style.py",
+      "1. Neural style|1|1-neural_style.py",
+      "2. Neural style|1|2-neural_style.py",
+      "3. Neural style|1|3-neural_style.py",
+      "4. Neural style|1|4-neural_style.py",
+      "5. Neural style|1|5-neural_style.py",
+      "6. Neural style|1|6-neural_style.py",
+      "7. Neural style|1|7-neural_style.py",
+      "8. Neural style|1|8-neural_style.py",
+      "9. Neural style|1|9-neural_style.py",
+      "10. Neural style|1|10-neural_style.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/neural_style_transfer"
     },
     {
      "slug": "probability",
      "title": "Probability",
      "day": 101,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Fondations mathématiques du machine learning : algèbre linéaire, probabilités et statistiques.",
+     "tasks": [
+      "0. Binomial|1|binomial.py",
+      "1. Exponential|1|exponential.py",
+      "2. Normal|1|normal.py",
+      "3. Poisson|1|poisson.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/math/probability"
     },
     {
      "slug": "advanced-linear-algebra",
      "title": "Advanced Linear Algebra",
      "day": 108,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Fondations mathématiques du machine learning : algèbre linéaire, probabilités et statistiques.",
+     "tasks": [
+      "0. Determinant|1|0-determinant.py",
+      "1. Minor|1|1-minor.py",
+      "2. Cofactor|1|2-cofactor.py",
+      "3. Adjugate|1|3-adjugate.py",
+      "4. Inverse|1|4-inverse.py",
+      "5. Definiteness|1|5-definiteness.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/math/advanced_linear_algebra"
     },
     {
      "slug": "multivariate-probability",
      "title": "Multivariate Probability",
      "day": 115,
      "durationDays": 1,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Fondations mathématiques du machine learning : algèbre linéaire, probabilités et statistiques.",
+     "tasks": [
+      "0. Mean cov|1|0-mean_cov.py",
+      "1. Correlation|1|1-correlation.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/math/multivariate_prob"
     },
     {
      "slug": "bayesian-probability",
      "title": "Bayesian Probability",
      "day": 116,
      "durationDays": 6,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Fondations mathématiques du machine learning : algèbre linéaire, probabilités et statistiques.",
+     "tasks": [
+      "0. Likelihood|1|0-likelihood.py",
+      "1. Intersection|1|1-intersection.py",
+      "2. Marginal|1|2-marginal.py",
+      "3. Posterior|1|3-posterior.py",
+      "100. Continuous|1|100-continuous.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/math/bayesian_prob"
     },
     {
      "slug": "dimensionality-reduction",
      "title": "Dimensionality Reduction",
      "day": 122,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage non supervisé : réduction de dimension, clustering et modèles génératifs.",
+     "tasks": [
+      "0. Pca|1|0-pca.py",
+      "1. Pca|1|1-pca.py",
+      "2. P init|1|2-P_init.py",
+      "3. Entropy|1|3-entropy.py",
+      "4. P affinities|1|4-P_affinities.py",
+      "5. Q affinities|1|5-Q_affinities.py",
+      "6. Grads|1|6-grads.py",
+      "7. Cost|1|7-cost.py",
+      "8. Tsne|1|8-tsne.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/unsupervised_learning/dimensionality_reduction"
     },
     {
      "slug": "clustering",
      "title": "Clustering",
      "day": 129,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage non supervisé : réduction de dimension, clustering et modèles génératifs.",
+     "tasks": [
+      "0. Initialize|1|0-initialize.py",
+      "1. Kmeans|1|1-kmeans.py",
+      "2. Variance|1|2-variance.py",
+      "3. Optimum|1|3-optimum.py",
+      "4. Initialize|1|4-initialize.py",
+      "5. Pdf|1|5-pdf.py",
+      "6. Expectation|1|6-expectation.py",
+      "7. Maximization|1|7-maximization.py",
+      "8. EM|1|8-EM.py",
+      "9. BIC|1|9-BIC.py",
+      "10. Kmeans|1|10-kmeans.py",
+      "11. Gmm|1|11-gmm.py",
+      "12. Agglomerative|1|12-agglomerative.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/unsupervised_learning/clustering"
     },
     {
      "slug": "hyperparameter-tuning",
      "title": "Hyperparameter Tuning",
      "day": 136,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage non supervisé : réduction de dimension, clustering et modèles génératifs.",
+     "tasks": [
+      "0. Gp|1|0-gp.py",
+      "1. Gp|1|1-gp.py",
+      "2. Gp|1|2-gp.py",
+      "3. Bayes opt|1|3-bayes_opt.py",
+      "4. Bayes opt|1|4-bayes_opt.py",
+      "5. Bayes opt|1|5-bayes_opt.py",
+      "6. Bayes opt|1|6-bayes_opt.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/unsupervised_learning/hyperparameter_tuning"
     },
     {
      "slug": "autoencoders",
      "title": "Autoencoders",
      "day": 143,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage non supervisé : réduction de dimension, clustering et modèles génératifs.",
+     "tasks": [
+      "0. Vanilla|1|0-vanilla.py",
+      "1. Sparse|1|1-sparse.py",
+      "2. Convolutional|1|2-convolutional.py",
+      "3. Variational|1|3-variational.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/unsupervised_learning/autoencoders"
     },
     {
      "slug": "gans",
      "title": "GANs",
      "day": 150,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage non supervisé : réduction de dimension, clustering et modèles génératifs.",
+     "tasks": [
+      "0. Simple gan|1|0-simple_gan.py",
+      "1. Wgan clip|1|1-wgan_clip.py",
+      "2. Wgan gp|1|2-wgan_gp.py",
+      "3. Generate faces|1|3-generate_faces.py",
+      "4. Wgan gp|1|4-wgan_gp.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/unsupervised_learning/gan"
     },
     {
      "slug": "rnns",
      "title": "RNNs",
      "day": 157,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Rnn cell|1|0-rnn_cell.py",
+      "1. Rnn|1|1-rnn.py",
+      "2. Gru cell|1|2-gru_cell.py",
+      "3. Lstm cell|1|3-lstm_cell.py",
+      "4. Deep rnn|1|4-deep_rnn.py",
+      "5. Bi forward|1|5-bi_forward.py",
+      "6. Bi backward|1|6-bi_backward.py",
+      "7. Bi output|1|7-bi_output.py",
+      "8. Bi rnn|1|8-bi_rnn.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/RNNs"
     },
     {
      "slug": "time-series-forecasting",
      "title": "Time Series Forecasting",
      "day": 164,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Forecast btc|1|forecast_btc.py",
+      "1. Preprocess data|1|preprocess_data.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/time_series"
     },
     {
      "slug": "natural-language-processing-word-embeddings",
      "title": "Natural Language Processing - Word Embeddings",
      "day": 171,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Bag of words|1|0-bag_of_words.py",
+      "1. Tf idf|1|1-tf_idf.py",
+      "2. Word2vec|1|2-word2vec.py",
+      "3. Gensim to keras|1|3-gensim_to_keras.py",
+      "4. Fasttext|1|4-fasttext.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/word_embeddings"
     },
     {
      "slug": "natural-language-processing-evaluation-metrics",
      "title": "Natural Language Processing - Evaluation Metrics",
      "day": 178,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Uni bleu|1|0-uni_bleu.py",
+      "1. Ngram bleu|1|1-ngram_bleu.py",
+      "2. Cumulative bleu|1|2-cumulative_bleu.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/nlp_metrics"
     },
     {
      "slug": "attention",
      "title": "Attention",
      "day": 185,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Rnn encoder|1|0-rnn_encoder.py",
+      "1. Self attention|1|1-self_attention.py",
+      "2. Rnn decoder|1|2-rnn_decoder.py",
+      "4. Positional encoding|1|4-positional_encoding.py",
+      "5. Sdp attention|1|5-sdp_attention.py",
+      "6. Multihead attention|1|6-multihead_attention.py",
+      "7. Transformer encoder block|1|7-transformer_encoder_block.py",
+      "8. Transformer decoder block|1|8-transformer_decoder_block.py",
+      "9. Transformer encoder|1|9-transformer_encoder.py",
+      "10. Transformer decoder|1|10-transformer_decoder.py",
+      "11. Transformer|1|11-transformer.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/attention"
     },
     {
      "slug": "transformer-applications",
      "title": "Transformer Applications",
      "day": 192,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Dataset|1|0-dataset.py",
+      "1. Dataset|1|1-dataset.py",
+      "2. Dataset|1|2-dataset.py",
+      "3. Dataset|1|3-dataset.py",
+      "4. Create masks|1|4-create_masks.py",
+      "5. Train|1|5-train.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/transformer_apps"
     },
     {
      "slug": "qa-bot",
      "title": "QA Bot",
      "day": 199,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage supervisé : réseaux de neurones, vision par ordinateur et traitement du langage.",
+     "tasks": [
+      "0. Qa|1|0-qa.py",
+      "1. Loop|1|1-loop.py",
+      "2. Qa|1|2-qa.py",
+      "3. Semantic search|1|3-semantic_search.py",
+      "4. Qa|1|4-qa.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/supervised_learning/qa_bot"
     },
     {
      "slug": "q-learning",
      "title": "Q-learning",
      "day": 206,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage par renforcement : un agent apprend par essais et récompenses.",
+     "tasks": [
+      "0. Load env|1|0-load_env.py",
+      "1. Q init|1|1-q_init.py",
+      "2. Epsilon greedy|1|2-epsilon_greedy.py",
+      "3. Q learning|1|3-q_learning.py",
+      "4. Play|1|4-play.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/reinforcement_learning/q_learning"
     },
     {
      "slug": "deep-q-learning",
      "title": "Deep Q-learning",
      "day": 213,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage par renforcement : un agent apprend par essais et récompenses.",
+     "tasks": [
+      "0. Play|1|play.py",
+      "1. Train|1|train.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/reinforcement_learning/deep_q_learning"
     },
     {
      "slug": "temporal-difference",
      "title": "Temporal Difference",
      "day": 220,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage par renforcement : un agent apprend par essais et récompenses.",
+     "tasks": [
+      "0. Monte carlo|1|0-monte_carlo.py",
+      "1. Td lambtha|1|1-td_lambtha.py",
+      "2. Sarsa lambtha|1|2-sarsa_lambtha.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/reinforcement_learning/temporal_difference"
     },
     {
      "slug": "policy-gradients",
      "title": "Policy Gradients",
      "day": 227,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Apprentissage par renforcement : un agent apprend par essais et récompenses.",
+     "tasks": [
+      "0. Policy gradient|1|policy_gradient.py",
+      "1. Train|1|train.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/reinforcement_learning/policy_gradients"
     },
     {
      "slug": "pandas",
      "title": "Pandas",
      "day": 234,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Chaîne de données : collecte, stockage, nettoyage et préparation des données pour un modèle.",
+     "tasks": [
+      "0. From numpy|1|0-from_numpy.py",
+      "1. From dictionary|1|1-from_dictionary.py",
+      "2. From file|1|2-from_file.py",
+      "3. Rename|1|3-rename.py",
+      "4. Array|1|4-array.py",
+      "5. Slice|1|5-slice.py",
+      "6. Flip switch|1|6-flip_switch.py",
+      "7. High|1|7-high.py",
+      "8. Prune|1|8-prune.py",
+      "9. Fill|1|9-fill.py",
+      "10. Index|1|10-index.py",
+      "11. Concat|1|11-concat.py",
+      "12. Hierarchy|1|12-hierarchy.py",
+      "13. Analyze|1|13-analyze.py",
+      "14. Visualize|1|14-visualize.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/pipeline/pandas"
     },
     {
      "slug": "data-collection-apis",
      "title": "Data Collection - APIs",
      "day": 241,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Chaîne de données : collecte, stockage, nettoyage et préparation des données pour un modèle.",
+     "tasks": [
+      "0. Passengers|1|0-passengers.py",
+      "1. Sentience|1|1-sentience.py",
+      "2. User location|1|2-user_location.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/pipeline/apis"
     },
     {
      "slug": "databases",
      "title": "Databases",
      "day": 248,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Chaîne de données : collecte, stockage, nettoyage et préparation des données pour un modèle.",
+     "tasks": [
+      "0. Create database if missing|1|0-create_database_if_missing.sql",
+      "1. First table|1|1-first_table.sql",
+      "2. List values|1|2-list_values.sql",
+      "3. Insert value|1|3-insert_value.sql",
+      "4. Best score|1|4-best_score.sql",
+      "5. Average|1|5-average.sql",
+      "6. Avg temperatures|1|6-avg_temperatures.sql",
+      "7. Max state|1|7-max_state.sql",
+      "8. Genre id by show|1|8-genre_id_by_show.sql",
+      "9. No genre|1|9-no_genre.sql",
+      "10. Count shows by genre|1|10-count_shows_by_genre.sql",
+      "11. Rating shows|1|11-rating_shows.sql",
+      "12. Rating genres|1|12-rating_genres.sql",
+      "13. Uniq users|1|13-uniq_users.sql",
+      "14. Country users|1|14-country_users.sql",
+      "15. Fans|1|15-fans.sql",
+      "16. Glam rock|1|16-glam_rock.sql",
+      "17. Init|1|17-init.sql",
+      "18. Init|1|18-init.sql",
+      "19. Bonus|1|19-bonus.sql",
+      "20. Average score|1|20-average_score.sql",
+      "21. Div|1|21-div.sql",
+      "30. All|1|30-all.py",
+      "31. Insert school|1|31-insert_school.py",
+      "32. Update topics|1|32-update_topics.py",
+      "33. Schools by topic|1|33-schools_by_topic.py",
+      "34. Log stats|1|34-log_stats.py",
+      "100. Index my names|1|100-index_my_names.sql",
+      "101. Index name score|1|101-index_name_score.sql",
+      "102. Init|1|102-init.sql",
+      "103. Average weighted score|1|103-average_weighted_score.sql",
+      "105. Students|1|105-students.py",
+      "106. Log stats|1|106-log_stats.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/pipeline/databases"
     },
     {
      "slug": "data-preprocessing",
      "title": "Data Preprocessing",
      "day": 255,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "description": "Chaîne de données : collecte, stockage, nettoyage et préparation des données pour un modèle.",
      "locked": true,
      "tasks": []
     },
@@ -3135,16 +3437,24 @@
      "title": "Data Augmentation",
      "day": 262,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
-     "locked": true,
-     "tasks": []
+     "description": "Chaîne de données : collecte, stockage, nettoyage et préparation des données pour un modèle.",
+     "tasks": [
+      "0. Flip|1|0-flip.py",
+      "1. Crop|1|1-crop.py",
+      "2. Rotate|1|2-rotate.py",
+      "3. Contrast|1|3-contrast.py",
+      "4. Brightness|1|4-brightness.py",
+      "5. Hue|1|5-hue.py",
+      "100. Pca|1|100-pca.py"
+     ],
+     "sourceUrl": "https://github.com/loicleguen/holbertonschool-machine_learning/tree/HEAD/pipeline/data_augmentation"
     },
     {
      "slug": "ml-life-cycle",
      "title": "ML Life Cycle",
      "day": 269,
      "durationDays": 2,
-     "description": "Structure importée de l'intranet. Les consignes réécrites et la correction automatique arriveront cursus par cursus ; en attendant, suis l'énoncé original.",
+     "description": "Cycle de vie d un projet de machine learning : du problème au déploiement et au suivi du modèle.",
      "locked": true,
      "tasks": []
     }

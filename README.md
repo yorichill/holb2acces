@@ -27,7 +27,13 @@ au début de la formation et durée. Chaque personne choisit ensuite sa date de 
 Les projets Kickstart renvoient vers leur fiche du dépôt public
 [kickstart-holberton-projects](https://github.com/EvaGLN/kickstart-holberton-projects) (« Fiche source ») ;
 seuls les titres et les tâches en sont repris. Le parcours RNCP 5 (Développeur Web et Web Mobile) en fait partie.
-Les projets Machine Learning encore marqués « pas encore ouverts » n'ont que leur titre et leur durée.
+
+La structure des projets Machine Learning (numéro de tâche + fichier attendu) vient de dépôts publics
+d'anciens étudiants, via `node prisma/tools/extract-ml.mjs prisma/data/formations.json` : on n'en reprend
+que les noms de fichiers, jamais les consignes ni les solutions. Les consignes réécrites et la correction
+automatique n'existent que pour 4 projets (Linear Algebra, Plotting, Calculus, Keras) ; les autres renvoient
+à leur « Fiche source ». Deux projets récents (prétraitement des données, cycle de vie ML) restent marqués
+« pas encore ouverts » faute de source publique.
 
 Tests Python/ML (`checks/ml/...`) : avec Docker, construire l'image une fois avec `npm run checker:build`.
 Sans Docker, `CHECKER_ALLOW_LOCAL=1` (dans `.env`) les lance avec ton Python local, **sans isolation** :
